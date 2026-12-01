@@ -6,9 +6,9 @@ pub mod error;
 pub mod runner;
 
 pub const START_SEASON: usize = 2015;
-pub const MAX_SEASONS: usize = 12; // empty YYYY season also included as a template
+pub const MAX_SEASONS: usize = 13; // empty YYYY season also included as a template
 pub const MAX_DAYS: usize = 25;
-pub const MAX_DAYS_2025: usize = 12;
+pub const MAX_DAYS_FROM_2025: usize = 12;
 
 // very slow puzzles (taking >5s) are excluded by default. They can be run individually.
 pub const SKIP_SLOW: bool = true;
@@ -63,5 +63,6 @@ pub const PUZZLES: [Option<Season>; MAX_SEASONS] = [
     Some(crate::aoc2023::PUZZLES),
     Some(crate::aoc2024::PUZZLES),
     Some(crate::aoc2025::PUZZLES),
+    Some(crate::aoc2026::PUZZLES),
     None, // Some(crate::aocYYYY::PUZZLES),
 ];

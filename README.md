@@ -1,8 +1,8 @@
 # Advent of Code solutions in Rust by TBali
 
-![rust v1.98](https://shields.io/badge/rust-1.98-blue?logo=rust)
+![rust v1.100](https://shields.io/badge/rust-1.100-blue?logo=rust)
 ![build](https://img.shields.io/github/actions/workflow/status/tbali0524/advent-of-code-rust/qa.yml)
-![AoC stars](https://img.shields.io/badge/total%20AoC%20⭐-252-green)
+![AoC stars](https://img.shields.io/badge/total%20AoC%20⭐-254-green)
 ![license](https://img.shields.io/github/license/tbali0524/advent-of-code-rust)
 
 * [AoC website](https://adventofcode.com/)

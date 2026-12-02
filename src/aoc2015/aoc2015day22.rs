@@ -129,7 +129,6 @@ impl WizardGameState {
         }
     }
 
-    #[expect(clippy::needless_range_loop)]
     fn all_valid_spells(&self) -> Vec<usize> {
         let mut spells = Vec::new();
         if self.enemy_hp <= 0 || self.hp <= 0 {

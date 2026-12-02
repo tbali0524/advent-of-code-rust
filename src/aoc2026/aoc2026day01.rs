@@ -19,7 +19,10 @@ pub fn solve(input: PuzzleInput) -> PuzzleResult {
     // ---------- Parse and Check input
     let mut id_counts = OrderMap::new();
     for &id in input.iter() {
-        id_counts.entry(id).and_modify(|counter| *counter += 1).or_insert(1);
+        id_counts
+            .entry(id)
+            .and_modify(|counter| *counter += 1)
+            .or_insert(1);
     }
     if id_counts.len() < 3 {
         Err("input lines must contain at least three different numbers")?;
@@ -28,13 +31,20 @@ pub fn solve(input: PuzzleInput) -> PuzzleResult {
     let mut ans1 = 1;
     let mut ans2 = 1;
     // Sort by value in descending order, consuming `scores`
-    let sorted_id_counts: OrderMap<_, _> = id_counts
-        .sorted_by(|_k1, v1, _k2, v2| v2.cmp(v1))
-        .collect();
+    let sorted_id_counts: OrderMap<_, _> =
+        id_counts.sorted_by(|_k1, v1, _k2, v2| v2.cmp(v1)).collect();
     for i in 0..3 {
-        ans1 *= sorted_id_counts.get_index(i).unwrap().0.parse::<ItemType>()
+        ans1 *= sorted_id_counts
+            .get_index(i)
+            .unwrap()
+            .0
+            .parse::<ItemType>()
             .map_err(|_| "input must contain only non-negative integers")?;
-        ans2 *= sorted_id_counts.get_index(sorted_id_counts.len() - 1 - i).unwrap().0.parse::<ItemType>()
+        ans2 *= sorted_id_counts
+            .get_index(sorted_id_counts.len() - 1 - i)
+            .unwrap()
+            .0
+            .parse::<ItemType>()
             .map_err(|_| "input must contain only non-negative integers")?;
     }
     Ok((ans1.to_string(), ans2.to_string()))
@@ -58,16 +68,28 @@ mod tests {
 
     #[test]
     fn invalid_must_contain_3_ids() {
-        test_invalid_msg(&[&"1", &"2"], solve, "input lines must contain at least three different numbers");
+        test_invalid_msg(
+            &[&"1", &"2"],
+            solve,
+            "input lines must contain at least three different numbers",
+        );
     }
 
     #[test]
     fn invalid_must_contain_3_different_ids() {
-        test_invalid_msg(&[&"1", &"2", &"1"], solve, "input lines must contain at least three different numbers");
+        test_invalid_msg(
+            &[&"1", &"2", &"1"],
+            solve,
+            "input lines must contain at least three different numbers",
+        );
     }
 
     #[test]
     fn invalid_must_contain_integers() {
-        test_invalid_msg(&[&"1", &"2", &"a"], solve, "input must contain only non-negative integers");
+        test_invalid_msg(
+            &[&"1", &"2", &"a"],
+            solve,
+            "input must contain only non-negative integers",
+        );
     }
 }

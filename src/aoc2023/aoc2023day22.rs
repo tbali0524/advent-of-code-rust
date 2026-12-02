@@ -111,6 +111,7 @@ impl Area {
         })
     }
 
+    #[expect(clippy::needless_range_loop)]
     fn freefall(&mut self) {
         let mut sorted_bricks = self.bricks.clone();
         sorted_bricks.sort_by_key(|b| b.from[2]);
@@ -132,6 +133,7 @@ impl Area {
         }
     }
 
+    #[expect(clippy::needless_range_loop)]
     fn fall_brick_to_z(&mut self, id: usize, new_z: usize) {
         let b = &self.bricks[id];
         let fall_by = b.from[2] - new_z;

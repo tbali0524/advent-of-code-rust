@@ -353,7 +353,7 @@ Hint from `subreddit` was used for Day 14 part 2 (what shape to look for).
 |  +  |2025|  7|Laboratories                              |simulation                                               |
 |  +  |2025|  8|Playground                                |graph                                                    |
 |  +  |2025|  9|Movie Theater                             |point in polygon                                         |
-|  p  |2025| 10|Factory                                   |BFS, backtracking                                        |
+|  1  |2025| 10|Factory                                   |BFS, backtracking                                        |
 |  +  |2025| 11|Reactor                                   |recursion, memoization                                   |
 |  +  |2025| 12|Christmas Tree Farm                       |                                                         |
 
@@ -363,13 +363,13 @@ Hint from `subreddit` was used for Day 14 part 2 (what shape to look for).
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
 |  +  |2026|  1|Dusty Shed                                |                                                         |
 |  +  |2026|  2|Fulminating Farmland                      |                                                         |
-|     |2026|  3|                                          |                                                         |
-|     |2026|  4|                                          |                                                         |
-|     |2026|  5|                                          |                                                         |
-|     |2026|  6|                                          |                                                         |
-|     |2026|  7|                                          |                                                         |
-|     |2026|  8|                                          |                                                         |
-|     |2026|  9|                                          |                                                         |
-|     |2026| 10|                                          |                                                         |
-|     |2026| 11|                                          |                                                         |
-|     |2026| 12|                                          |                                                         |
+|  -  |2026|  3|Foggy Forest                              |                                                         |
+|  -  |2026|  4|Perilous Pier                             |                                                         |
+|  -  |2026|  5|Rhythmic Factory                          |                                                         |
+|  -  |2026|  6|Obscured Airfield                         |                                                         |
+|  -  |2026|  7|Lava Flows                                |                                                         |
+|  -  |2026|  8|Word Pass                                 |                                                         |
+|  -  |2026|  9|Peaceful Parlor                           |                                                         |
+|  -  |2026| 10|Icy Expanse                               |                                                         |
+|  -  |2026| 11|Sprawling Warehouse                       |                                                         |
+|  -  |2026| 12|Unfathomable Workshop                     |                                                         |

@@ -1,0 +1,39 @@
+# Instructions for coding [agents](https://agents.md/)
+
+## Overview
+
+This repo is used to solve __Advent of Code__ ("__AoC__") solo I/O coding puzzles, either manually or with an AI agent.
+
+## Repo structure
+
+- Each puzzle has a __Year__ and a __Day__. In the description below, replace `{YYYY}` with the Year and `{DD}` with the Day (also remove the curly brackets). Year is between 2015 and 2026. Day is between 1 and 25 for years before 2025, and only between 1 and 12 from year 2025. The day must be padded to two digits with a leading `0`.
+- Each puzzle has two related __Parts__. The second part is accessible only after the correct solution to the first part is supmitted to the AoC website.
+- Each puzzle __statement__ is a text file in the `statements/{YYYY}/` subfolder. Filename convention is `aocYYYYdayDD.statement.txt`.
+- Each puzzle __input__ is a text file in the `statements/{YYYY}/` subfolder. Filename convention is `Aoc{YYYY}Day{DD}.txt`.
+- Most puzzle statements also contain 1 or more (typically shorter) example inputs and the expected result for these inputs. These example inputs are also in the `statements/{YYYY}/` subfolder, with filenames `Aoc{YYYY}Day{DD}ex{N}.txt`, where {N} is 1, 2, etc.
+- Each puzzle __solution__ is in a Rust source file in the `src/aoc{YYYY}/` subfolder. Filename convention is `aoc{YYYY}day{DD}.rs`.
+    - Each puzzle solution implements the function `pub fn solve()`.
+    - Each puzzle solution contains a `pub fn metadata()` function with the puzzle title, year, day and the example solution(s).
+    - All solutions are referenced in the files `src/aocYYYY.rs`, in the `PUZZLES` array.
+
+## Skills
+
+- Use the repo-skills `download-puzzle` and `solve-puzzle` as needed.
+
+## Running and testing puzzles
+
+The repo has a simple CLI runner in the `main()`.
+
+- Use `cargo run --release` to run all puzzles.
+- Use `cargo run --release -- {YYYY} {DD}` to run specific puzzle.
+- Use `cargo run --release -- {YYYY}` to run all puzzles for a given Year.
+- Use `cargo test {YYYY}day{DD}` to tun unit tests.
+
+## Coding style
+
+- Use only stable Rust features. Never use unsafe code.
+- Preferably use only the standard library. If needed, use the dependencies already added to `Cargo.toml`. Add new dependencies as a last resort.
+- Use common Rust coding style and best practices.
+- Use `cargo fmt` to format the code you generated.
+- Use `cargo clippy --fix --allow-dirty` to detect and fix any clippy issues.
+- Use `cargo check` to check if the source code builds.

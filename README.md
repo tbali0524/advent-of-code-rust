@@ -10,9 +10,13 @@
 * [Puzzle list](puzzles.md) with topics and my completion status (in Rust)
 * [Results and running times](results.md)
 * [This repo on GitHub](https://github.com/tbali0524/advent-of-code-rust)
-* [My AoC solutions in PHP](https://github.com/tbali0524/advent-of-code-solutions) (complete 10 seasons, 514⭐)
+* [My AoC solutions in PHP](https://github.com/tbali0524/advent-of-code-solutions) (complete 10 seasons, 538⭐)
 
-This repo contains my AoC solutions in Rust, and a simple CLI runner. The first 9 seasons I originally solved in PHP, and later rewrote some solutions (~3.5 seasons) in Rust. From season 2024 I solved the puzzles first in Rust (and rewrote them in PHP later).
+This repo contains my AoC solutions in Rust, and a simple CLI runner.
+
+* The first 9 seasons I originally solved (manually) in PHP, and later rewrote (manually) some solutions (~3.5 seasons) in Rust.
+* In seasons 2024 and 2025 I solved the puzzles first (manually) in Rust (and rewrote them manually in PHP later).
+* In season 2026 I solved some puzzles manually and after the season close I started to experiment with LLMs.
 
 ## Usage
 
@@ -34,24 +38,24 @@ cargo doc --no-deps --document-private-items --open
 # -- test
 cargo nextest run # needs cargo plugin: <https://nexte.st/>
 cargo test
-cargo test 2025
-cargo test 2025day01
+cargo test 2026
+cargo test 2026day01
 cargo test cli
 # in Powershell:
 $Env:RUST_BACKTRACE=1; cargo test
 cargo run
-cargo run -- 2025
-cargo run -- 2025 1
+cargo run -- 2026
+cargo run -- 2026 1
 # -- run
 cargo build --release
 target/release/aoc
-target/release/aoc 2025
-target/release/aoc 2025 1
+target/release/aoc 2026
+target/release/aoc 2026 1
 cargo run --release
 # -- shortcut run (Windows)
 ./aoc.bat
-./aoc.bat 2025
-./aoc.bat 2025 1
+./aoc.bat 2026
+./aoc.bat 2026 1
 ./aoc.bat --help
 # -- profiling (Windows), using [samply](https://github.com/mstange/samply/)
 cargo build --profile profiling

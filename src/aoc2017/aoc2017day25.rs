@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/25)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "The Halting Problem",
         solution: ("2832", "0"),
         example_solutions: vec![("3", "0")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2016/day/9)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Explosives in Cyberspace",
         solution: ("74532", "11558231665"),
         example_solutions: vec![("57", "0"), ("0", "242394")], // 9 + 20 + 241920 + 445
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/10)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Knot Hash",
         solution: ("52070", "7f94112db4e32e19cf6502073c66f9bb"),
         example_solutions: vec![("12", "0"), ("0", "3efbe78a8d82f29979031a4aa0b16a9d")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

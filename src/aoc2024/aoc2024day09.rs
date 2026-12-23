@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/9)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Disk Fragmenter",
         solution: ("6332189866718", "6353648390778"),
         example_solutions: vec![("1928", "2858")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

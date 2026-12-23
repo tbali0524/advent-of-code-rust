@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/5)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "If You Give A Seed A Fertilizer",
         solution: ("289863851", "60568880"),
         example_solutions: vec![("35", "46")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/15)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp;
 use std::collections::HashMap;
 
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Science for Hungry People",
         solution: ("21367368", "1766400"),
         example_solutions: vec![("62842880", "57600000")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

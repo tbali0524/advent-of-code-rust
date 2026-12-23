@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/16)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use priority_queue::PriorityQueue;
 use std::cmp::Reverse;
 use std::collections::{HashMap, HashSet};
@@ -12,6 +12,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Reindeer Maze",
         solution: ("107468", "533"),
         example_solutions: vec![("7036", "45"), ("11048", "64")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

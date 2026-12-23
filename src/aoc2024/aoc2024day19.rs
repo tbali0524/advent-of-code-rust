@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/19)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use core::cmp::Reverse;
 use std::cmp::min;
 use std::collections::{BinaryHeap, HashMap, HashSet};
@@ -12,6 +12,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Linen Layout",
         solution: ("247", "692596560138745"),
         example_solutions: vec![("6", "16")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

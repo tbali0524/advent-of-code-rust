@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2026/day/3)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,12 +9,13 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "...",
         solution: ("0", "0"),
         example_solutions: vec![("0", "0")],
+        solve_method: SolveMethod::NotSolved,
     }
 }
 
 pub fn solve(input: PuzzleInput) -> PuzzleResult {
     // ---------- Parse and Check input
-    if input.len() == 0 {
+    if input.is_empty() {
         Err("input must contain only a single line")?;
     }
     // ---------- Part 1

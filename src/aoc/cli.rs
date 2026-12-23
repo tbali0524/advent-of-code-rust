@@ -6,7 +6,7 @@ use super::{MAX_DAYS, MAX_SEASONS, START_SEASON};
 use std::env;
 use std::process::ExitCode;
 
-pub const MSG_TITLE: &str = "Advent of Code - solutions in Rust, (c) 2026 by TBali";
+pub const MSG_TITLE: &str = "Advent of Code - solutions in Rust, (c) 2027 by TBali";
 pub const RUN_PARALLEL: bool = true;
 
 const ARG_HELP: &str = "--help";
@@ -63,7 +63,7 @@ fn parse_args(args: &[String]) -> Result<(Option<usize>, Option<usize>), &'stati
                 .parse::<usize>()
                 .map_err(|_| "Invalid argument: year must be integer")?;
             if !(START_SEASON..START_SEASON + MAX_SEASONS).contains(&year) {
-                return Err("Invalid argument: year out of range (valid: 2015-2024)");
+                return Err("Invalid argument: year out of range (valid: 2015-2027)");
             }
             Ok((Some(year), None))
         }
@@ -75,7 +75,7 @@ fn parse_args(args: &[String]) -> Result<(Option<usize>, Option<usize>), &'stati
                 .parse::<usize>()
                 .map_err(|_| "Invalid argument: day must be integer")?;
             if !(START_SEASON..START_SEASON + MAX_SEASONS).contains(&year) {
-                return Err("Invalid argument: year out of range (valid: 2015-2024)");
+                return Err("Invalid argument: year out of range (valid: 2015-2027)");
             }
             if !(1..=MAX_DAYS).contains(&day) {
                 return Err("Invalid argument: day out of range (valid: 1-25)");
@@ -108,12 +108,12 @@ pub mod tests {
         let args = [String::from("aoc"), String::from("2014")];
         assert_eq!(
             parse_args(&args),
-            Err("Invalid argument: year out of range (valid: 2015-2024)")
+            Err("Invalid argument: year out of range (valid: 2015-2027)")
         );
         let args = [String::from("aoc"), String::from("2030")];
         assert_eq!(
             parse_args(&args),
-            Err("Invalid argument: year out of range (valid: 2015-2024)")
+            Err("Invalid argument: year out of range (valid: 2015-2027)")
         );
         let args = [String::from("aoc"), String::from("year"), String::from("2")];
         assert_eq!(
@@ -123,12 +123,12 @@ pub mod tests {
         let args = [String::from("aoc"), String::from("2014"), String::from("2")];
         assert_eq!(
             parse_args(&args),
-            Err("Invalid argument: year out of range (valid: 2015-2024)")
+            Err("Invalid argument: year out of range (valid: 2015-2027)")
         );
         let args = [String::from("aoc"), String::from("2030"), String::from("2")];
         assert_eq!(
             parse_args(&args),
-            Err("Invalid argument: year out of range (valid: 2015-2024)")
+            Err("Invalid argument: year out of range (valid: 2015-2027)")
         );
         let args = [
             String::from("aoc"),

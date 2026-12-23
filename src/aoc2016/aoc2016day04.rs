@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2016/day/4)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp::Reverse;
 use std::collections::HashMap;
 
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Security Through Obscurity",
         solution: ("137896", "501"),
         example_solutions: vec![("1514", "0")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

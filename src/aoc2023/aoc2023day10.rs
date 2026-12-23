@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/10)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashSet;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -17,6 +17,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
             ("0", "8"),
             ("0", "10"),
         ],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

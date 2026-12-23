@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/20)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Infinite Elves and Infinite Houses",
         solution: ("831600", "884520"),
         example_solutions: vec![("8", "0"), ("6", "0")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

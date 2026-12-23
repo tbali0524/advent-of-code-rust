@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/21)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Fractal Art",
         solution: ("125", "1782917"),
         example_solutions: vec![("12", "12")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2025/day/1)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Secret Entrance",
         solution: ("1092", "6616"),
         example_solutions: vec![("3", "6")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

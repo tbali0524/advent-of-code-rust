@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/2)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Cube Conundrum",
         solution: ("2617", "59795"),
         example_solutions: vec![("8", "2286")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

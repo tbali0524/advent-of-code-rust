@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2016/day/3)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Squares With Three Sides",
         solution: ("982", "1826"),
         example_solutions: Vec::new(),
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

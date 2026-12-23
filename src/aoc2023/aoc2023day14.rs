@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/14)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Parabolic Reflector Dish",
         solution: ("112048", "105606"),
         example_solutions: vec![("136", "64")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

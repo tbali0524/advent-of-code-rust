@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2016/day/8)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Two-Factor Authentication",
         solution: ("110", "ZJHRKCPLYJ"),
         example_solutions: vec![("6", "0")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

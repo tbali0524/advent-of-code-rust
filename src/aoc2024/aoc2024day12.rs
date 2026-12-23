@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/12)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -15,6 +15,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
             ("0", "236"),
             ("0", "368"),
         ],
+        solve_method: SolveMethod::Manual,
     }
 }
 

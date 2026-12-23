@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/9)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Mirage Maintenance",
         solution: ("1861775706", "1082"),
         example_solutions: vec![("114", "2")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

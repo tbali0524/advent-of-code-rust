@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/9)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Stream Processing",
         solution: ("14204", "6622"),
         example_solutions: vec![("50", "0"), ("0", "32")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

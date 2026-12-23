@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/25)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Let It Snow",
         solution: ("19980801", "0"),
         example_solutions: vec![("31916031", "0"), ("27995004", "0")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/19)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::{HashMap, HashSet};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Medicine for Rudolph",
         solution: ("535", "212"),
         example_solutions: vec![],
+        solve_method: SolveMethod::ManualUsingHint,
     }
 }
 

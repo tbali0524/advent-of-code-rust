@@ -2,7 +2,7 @@
 
 use std::char;
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::{HashMap, HashSet};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -12,6 +12,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "A Long Walk",
         solution: ("2106", "6350"),
         example_solutions: vec![("94", "154")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

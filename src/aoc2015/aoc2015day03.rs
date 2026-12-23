@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/3)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashSet;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Perfectly Spherical Houses in a Vacuum",
         solution: ("2592", "2360"),
         example_solutions: vec![("4", "3"), ("2", "11")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

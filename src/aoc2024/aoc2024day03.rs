@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/3)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Mull It Over",
         solution: ("174561379", "106921067"),
         example_solutions: vec![("161", "0"), ("0", "48")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

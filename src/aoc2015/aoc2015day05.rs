@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/5)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Doesn't He Have Intern-Elves For This?",
         solution: ("238", "69"),
         example_solutions: vec![("2", "0"), ("0", "2")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

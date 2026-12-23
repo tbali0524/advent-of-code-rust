@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/24)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use num_bigint::BigInt;
 use std::collections::HashSet;
 
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Never Tell Me The Odds",
         solution: ("31208", "580043851566574"),
         example_solutions: vec![("2", "47")],
+        solve_method: SolveMethod::ManualUsingHint,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/1)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Trebuchet?!",
         solution: ("56108", "55652"),
         example_solutions: vec![("142", "0"), ("0", "281")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

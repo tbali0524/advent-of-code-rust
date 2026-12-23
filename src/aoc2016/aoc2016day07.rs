@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2016/day/7)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashSet;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Internet Protocol Version 7",
         solution: ("118", "260"),
         example_solutions: vec![("2", "0"), ("0", "3")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

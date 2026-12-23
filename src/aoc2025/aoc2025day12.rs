@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2025/day/12)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Christmas Tree Farm",
         solution: ("505", "0"),
         example_solutions: vec![("2", "0")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

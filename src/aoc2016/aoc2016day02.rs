@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2016/day/2)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Bathroom Security",
         solution: ("24862", "46C91"),
         example_solutions: vec![("1985", "5DB3")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

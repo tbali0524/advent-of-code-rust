@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/23)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Opening the Turing Lock",
         solution: ("170", "247"),
         example_solutions: vec![("2", "2")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/21)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "RPG Simulator 20XX",
         solution: ("111", "188"),
         example_solutions: vec![],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

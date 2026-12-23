@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/20)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use regex::Regex;
 use std::collections::{HashMap, HashSet};
 
@@ -12,6 +12,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         solution: ("p243", "648"),
         // extra p prefix added, because example 1 part 1 solution is 0.
         example_solutions: vec![("p0", "2"), ("p2", "1")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

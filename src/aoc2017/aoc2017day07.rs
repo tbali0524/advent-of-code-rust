@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/7)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Recursive Circus",
         solution: ("gynfwly", "1526"),
         example_solutions: vec![("tknk", "60")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

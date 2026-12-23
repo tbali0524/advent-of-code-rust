@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2016/day/19)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "An Elephant Named Joseph",
         solution: ("1841611", "1423634"),
         example_solutions: vec![("3", "2")],
+        solve_method: SolveMethod::ManualUsingHint,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2018/day/1)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashSet;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Chronal Calibration",
         solution: ("590", "83445"),
         example_solutions: vec![("3", "2")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

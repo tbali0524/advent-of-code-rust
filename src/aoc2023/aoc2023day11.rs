@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/11)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Cosmic Expansion",
         solution: ("9329143", "710674907809"),
         example_solutions: vec![("374", "8410")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

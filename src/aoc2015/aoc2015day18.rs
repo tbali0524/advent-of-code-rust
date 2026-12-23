@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/18)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Like a GIF For Your Yard",
         solution: ("814", "924"),
         example_solutions: vec![("4", "17")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

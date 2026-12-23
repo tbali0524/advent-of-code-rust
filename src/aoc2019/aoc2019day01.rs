@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2019/day/1)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "The Tyranny of the Rocket Equation",
         solution: ("3287620", "4928567"),
         example_solutions: vec![("34241", "51316")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

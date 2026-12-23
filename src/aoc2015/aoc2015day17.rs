@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/17)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "No Such Thing as Too Much",
         solution: ("1304", "18"),
         example_solutions: vec![("4", "3")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

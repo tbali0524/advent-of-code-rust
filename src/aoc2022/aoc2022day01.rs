@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2022/day/1)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Calorie Counting",
         solution: ("72070", "211805"),
         example_solutions: vec![("24000", "45000")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/18)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 use std::collections::VecDeque;
 
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Duet",
         solution: ("9423", "7620"),
         example_solutions: vec![("4", "0"), ("0", "3")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

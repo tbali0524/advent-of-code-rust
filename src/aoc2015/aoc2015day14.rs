@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/14)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Reindeer Olympic",
         solution: ("2696", "1084"),
         example_solutions: vec![("1120", "689")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

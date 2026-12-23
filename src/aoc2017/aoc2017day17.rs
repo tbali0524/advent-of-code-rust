@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/17)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Spinlock",
         solution: ("1642", "33601318"),
         example_solutions: vec![("638", "0")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

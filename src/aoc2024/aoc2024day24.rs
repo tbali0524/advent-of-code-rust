@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/24)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Crossed Wires",
         solution: ("51107420031718", "cpm,ghp,gpr,krs,nks,z10,z21,z33"),
         example_solutions: vec![("4", "0"), ("2024", "0")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

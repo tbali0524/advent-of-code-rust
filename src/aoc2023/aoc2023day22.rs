@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/22)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashSet;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Sand Slabs",
         solution: ("434", "61209"),
         example_solutions: vec![("5", "7")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

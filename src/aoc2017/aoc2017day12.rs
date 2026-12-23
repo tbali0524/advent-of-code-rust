@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/12)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::{HashMap, HashSet};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Digital Plumber",
         solution: ("288", "211"),
         example_solutions: vec![("6", "2")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

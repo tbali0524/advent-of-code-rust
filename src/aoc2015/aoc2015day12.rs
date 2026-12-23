@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/12)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use serde_json::Value;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "JSAbacusFramework.io",
         solution: ("111754", "65402"),
         example_solutions: vec![("18", "0"), ("0", "16")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

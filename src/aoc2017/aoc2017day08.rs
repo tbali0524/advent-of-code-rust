@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/8)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "I Heard You Like Registers",
         solution: ("4567", "5636"),
         example_solutions: vec![("1", "10")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/15)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Warehouse Woes",
         solution: ("1383666", "1412866"),
         example_solutions: vec![("2028", "0"), ("10092", "9021"), ("0", "618")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

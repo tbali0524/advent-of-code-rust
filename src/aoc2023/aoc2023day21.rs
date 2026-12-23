@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/21)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashSet;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         solution: ("3820", "632421652138917"),
         // Part 2 solution is not valid for the example (different assumptions)
         example_solutions: vec![("16", "0")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

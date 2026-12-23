@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/6)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Memory Reallocation",
         solution: ("7864", "1695"),
         example_solutions: vec![("5", "4")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

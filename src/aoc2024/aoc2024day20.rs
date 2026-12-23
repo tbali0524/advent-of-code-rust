@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/20)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp::max;
 use std::collections::HashMap;
 
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Race Condition",
         solution: ("1450", "1015247"),
         example_solutions: vec![("10", "285")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

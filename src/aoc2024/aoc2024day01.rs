@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/1)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::iter::zip;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Historian Hysteria",
         solution: ("936063", "23150395"),
         example_solutions: vec![("11", "31")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

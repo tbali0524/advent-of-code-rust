@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/6)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashSet;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Guard Gallivant",
         solution: ("4515", "1309"),
         example_solutions: vec![("41", "6")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/23)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Coprocessor Conflagration",
         solution: ("8281", "911"),
         example_solutions: vec![],
+        solve_method: SolveMethod::ManualUsingHint,
     }
 }
 

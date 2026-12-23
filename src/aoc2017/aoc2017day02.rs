@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/2)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Corruption Checksum",
         solution: ("48357", "351"),
         example_solutions: vec![("18", "0"), ("0", "9")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

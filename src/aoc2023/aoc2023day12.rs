@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/12)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Hot Springs",
         solution: ("8193", "45322533163795"),
         example_solutions: vec![("21", "525152")],
+        solve_method: SolveMethod::ManualUsingHint,
     }
 }
 

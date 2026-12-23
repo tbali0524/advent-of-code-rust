@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/4)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use md5;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -12,6 +12,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         // examples excluded because taking +8 sec in release mode
         example_solutions: vec![],
         // example_solutions: vec![("609043", "0"), ("1048970", "0")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

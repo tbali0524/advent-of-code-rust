@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2016/day/1)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashSet;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "No Time for a Taxicab",
         solution: ("262", "131"),
         example_solutions: vec![("8", "4")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/3)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::{HashMap, HashSet};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Gear Ratios",
         solution: ("530849", "84900879"),
         example_solutions: vec![("4361", "467835")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

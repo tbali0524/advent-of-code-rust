@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/8)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::{HashMap, HashSet};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Resonant Collinearity",
         solution: ("320", "1157"),
         example_solutions: vec![("14", "34"), ("3", "9")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

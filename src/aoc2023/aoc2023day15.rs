@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/15)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Lens Library",
         solution: ("517015", "286104"),
         example_solutions: vec![("1320", "145")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

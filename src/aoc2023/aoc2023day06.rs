@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/6)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Wait For It",
         solution: ("3316275", "27102791"),
         example_solutions: vec![("288", "71503")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

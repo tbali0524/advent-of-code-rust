@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/25)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Code Chronicle",
         solution: ("3317", "0"),
         example_solutions: vec![("3", "0")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

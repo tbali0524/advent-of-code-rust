@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/19)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use regex::Regex;
 use std::collections::HashMap;
 
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Aplenty",
         solution: ("432434", "132557544578569"),
         example_solutions: vec![("19114", "167409079868000")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

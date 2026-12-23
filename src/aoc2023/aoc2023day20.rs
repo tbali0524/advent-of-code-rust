@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/20)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use priority_queue::PriorityQueue;
 use std::cmp::Reverse;
 use std::cmp::{max, min};
@@ -13,6 +13,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Pulse Propagation",
         solution: ("919383692", "247702167614647"),
         example_solutions: vec![("32000000", "0"), ("11687500", "0")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

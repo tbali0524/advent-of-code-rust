@@ -18,6 +18,17 @@
 |[2026](#2026)|![-](https://img.shields.io/badge/stars%20⭐-4-yellow)       |
 |__Total__    |![total](https://img.shields.io/badge/stars%20⭐-256-green)  |
 
+## Legend
+
+- `-`   : not solved yet
+- `1`   : solved manually, part 1 only
+- `+`   : solved manually, both parts
+- `+ h` : solved manually, using human hint
+- `+ t` : solved manually, by translating the (manual) PHP solution
+- `ai-s`: solved by AI agent autonomously
+- `ai-a`: solved with AI assistance
+- `ai-t`: AI-translated the (manual) PHP solution
+
 ## Puzzles
 
 ### 2015

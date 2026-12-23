@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/10)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Elves Look, Elves Say",
         solution: ("360154", "5103798"),
         example_solutions: vec![("6", "0")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2021/day/1)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Sonar Sweep",
         solution: ("1477", "1523"),
         example_solutions: vec![("7", "5")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

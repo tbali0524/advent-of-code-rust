@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/22)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Sporifica Virus",
         solution: ("5538", "2511090"),
         example_solutions: vec![("5587", "2511944")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

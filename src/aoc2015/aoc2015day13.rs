@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/13)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp;
 use std::collections::HashMap;
 
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Knights of the Dinner Table",
         solution: ("709", "668"),
         example_solutions: vec![("330", "0")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

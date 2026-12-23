@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/3)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Spiral Memory",
         solution: ("475", "279138"),
         example_solutions: vec![("3", "23"), ("31", "1968")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -12,11 +12,11 @@
 * [This repo on GitHub](https://github.com/tbali0524/advent-of-code-rust)
 * [My AoC solutions in PHP](https://github.com/tbali0524/advent-of-code-solutions) (complete 10 seasons, 538⭐)
 
-This repo contains my AoC solutions in Rust, and a simple CLI runner.
+This repo contains my AoC solutions in Rust and a simple CLI runner.
 
 * The first 9 seasons I originally solved (manually) in PHP, and later rewrote (manually) some solutions (~3.5 seasons) in Rust.
 * In seasons 2024 and 2025 I solved the puzzles first (manually) in Rust (and rewrote them manually in PHP later).
-* In season 2026 I solved some puzzles manually and after the season close I started to experiment with LLMs.
+* In season 2026 I solved some puzzles manually and after the season close I started to experiment with agentic coding.
 
 ## Usage
 
@@ -79,3 +79,10 @@ See also the [justfile](./justfile) for possible usage.
     * edit `src/lib.rs`: add a `pub mod aocYYYY;` line
     * edit `src/aoc.rs`: increase `MAX_SEASONS` and add a `Some(...)` item to `PUZZLES`
     * add and update `src/aocYYYY.rs` using the template in `src/aocYYYY.rs`
+
+## Agentic coding
+
+The repo contains generic [instructions](./AGENTS.md) and some specific skills for AI agents:
+
+* [solve-puzzle](.agents/skills/solve-puzzle/SKILL.md)
+* [download-puzzle](.agents/skills/download-puzzle/SKILL.md)

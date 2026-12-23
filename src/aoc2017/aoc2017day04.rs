@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/4)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "High-Entropy Passphrases",
         solution: ("386", "208"),
         example_solutions: vec![("2", "0"), ("0", "3")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

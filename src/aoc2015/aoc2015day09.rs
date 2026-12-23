@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/9)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp;
 use std::collections::HashMap;
 
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "All in a Single Night",
         solution: ("207", "804"),
         example_solutions: vec![("605", "982")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

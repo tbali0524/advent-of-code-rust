@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2022/day/16)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashSet;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "The Floor Will Be Lava",
         solution: ("7472", "7716"),
         example_solutions: vec![("46", "51")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/24)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "It Hangs in the Balance",
         solution: ("10439961859", "72050269"),
         example_solutions: vec![("99", "44")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

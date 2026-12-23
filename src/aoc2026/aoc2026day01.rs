@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2026/day/1)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use ordermap::OrderMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Dusty Shed",
         solution: ("138371296", "445611491"),
         example_solutions: vec![("186276", "193050")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

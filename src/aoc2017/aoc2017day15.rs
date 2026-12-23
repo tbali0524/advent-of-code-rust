@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/15)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Dueling Generators",
         solution: ("650", "336"),
         example_solutions: vec![("588", "309")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

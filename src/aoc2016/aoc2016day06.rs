@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2016/day/6)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Signals and Noise",
         solution: ("cyxeoccr", "batwpask"),
         example_solutions: vec![("easter", "advent")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

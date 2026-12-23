@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2020/day/1)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::{HashMap, HashSet};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Report Repair",
         solution: ("988771", "171933104"),
         example_solutions: vec![("514579", "241861950")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

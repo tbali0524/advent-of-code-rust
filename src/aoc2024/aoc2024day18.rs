@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/18)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashSet;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "RAM Run",
         solution: ("322", "60,21"),
         example_solutions: vec![("22", "6,1")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

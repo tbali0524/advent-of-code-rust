@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2025/day/2)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashSet;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Gift Shop",
         solution: ("40055209690", "50857215650"),
         example_solutions: vec![("1227775554", "4174379265")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

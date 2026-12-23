@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2025/day/6)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Trash Compactor",
         solution: ("6378679666679", "11494432585168"),
         example_solutions: vec![("4277556", "3263827")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

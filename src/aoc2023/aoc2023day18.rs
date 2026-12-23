@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/18)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp;
 use std::collections::{HashMap, HashSet};
 
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Lavaduct Lagoon",
         solution: ("40131", "104454050898331"),
         example_solutions: vec![("62", "952408144115")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

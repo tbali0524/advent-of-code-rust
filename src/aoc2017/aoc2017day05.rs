@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/5)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "A Maze of Twisty Trampolines, All Alike",
         solution: ("396086", "28675390"),
         example_solutions: vec![("5", "10")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

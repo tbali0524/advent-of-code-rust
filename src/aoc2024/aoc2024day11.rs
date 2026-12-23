@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/11)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Plutonian Pebbles",
         solution: ("197157", "234430066982597"),
         example_solutions: vec![("7", "0"), ("55312", "0")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

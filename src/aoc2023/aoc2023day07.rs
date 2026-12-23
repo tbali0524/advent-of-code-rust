@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/7)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::BTreeMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Camel Cards",
         solution: ("251121738", "251421071"),
         example_solutions: vec![("6440", "5905")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

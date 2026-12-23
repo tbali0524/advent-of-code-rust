@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/8)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp;
 use std::collections::HashMap;
 
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Haunted Wasteland",
         solution: ("21883", "12833235391111"),
         example_solutions: vec![("2", "0"), ("6", "0"), ("0", "6")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/13)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Point of Incidence",
         solution: ("29165", "32192"),
         example_solutions: vec![("405", "400")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

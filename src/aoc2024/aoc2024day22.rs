@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/22)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Monkey Market",
         solution: ("18261820068", "2044"),
         example_solutions: vec![("37327623", "0"), ("0", "23")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

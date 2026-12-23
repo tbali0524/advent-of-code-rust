@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/19)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "A Series of Tubes",
         solution: ("LXWCKGRAOY", "17302"),
         example_solutions: vec![("ABCDEF", "38")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

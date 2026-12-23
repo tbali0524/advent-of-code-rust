@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/23)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp::Reverse;
 use std::collections::{HashMap, HashSet};
 
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "LAN Party",
         solution: ("1200", "ag,gh,hh,iv,jx,nq,oc,qm,rb,sm,vm,wu,zr"),
         example_solutions: vec![("7", "co,de,ka,ta")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

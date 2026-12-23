@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/11)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Corporate Policy",
         solution: ("vzbxxyzz", "vzcaabcc"),
         example_solutions: vec![("abcdffaa", "0"), ("ghjaabcc", "0")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/1)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Not Quite Lisp",
         solution: ("74", "1795"),
         example_solutions: vec![("-3", "1"), ("0", "5")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

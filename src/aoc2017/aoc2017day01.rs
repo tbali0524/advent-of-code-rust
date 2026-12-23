@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/1)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Inverse Captcha",
         solution: ("1102", "1076"),
         example_solutions: vec![("9", "0"), ("0", "4")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

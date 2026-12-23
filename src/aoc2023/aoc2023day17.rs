@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/17)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use priority_queue::PriorityQueue;
 use std::cmp::Reverse;
 use std::collections::HashMap;
@@ -12,6 +12,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Clumsy Crucible",
         solution: ("684", "822"),
         example_solutions: vec![("102", "94"), ("0", "71")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2015/day/22)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp;
 use std::collections::BinaryHeap;
 
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "izard Simulator 20XX",
         solution: ("900", "1216"),
         example_solutions: vec![],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

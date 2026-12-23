@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2023/day/25)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::{HashMap, HashSet};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Snowverload",
         solution: ("619225", "0"),
         example_solutions: vec![("54", "0")],
+        solve_method: SolveMethod::ManualUsingHint,
     }
 }
 

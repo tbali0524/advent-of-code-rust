@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2025/day/10)
 
-use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleError, PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp::Reverse;
 use std::collections::HashSet;
 
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Factory",
         solution: ("509", "0"),
         example_solutions: vec![("7", "33")],
+        solve_method: SolveMethod::ManualPart1,
     }
 }
 

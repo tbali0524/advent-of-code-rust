@@ -2,15 +2,16 @@
 //!
 //! [aoc](https://adventofcode.com/YYYY/day/DD)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
-        year: 2024,
+        year: 2027,
         day: 0,
         title: "",
         solution: ("0", "0"),
         example_solutions: vec![("0", "0")],
+        solve_method: SolveMethod::NotSolved,
     }
 }
 

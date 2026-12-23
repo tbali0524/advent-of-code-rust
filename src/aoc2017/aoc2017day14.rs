@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/14)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 
 pub fn metadata() -> PuzzleMetaData<'static> {
     PuzzleMetaData {
@@ -9,6 +9,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Disk Defragmentation",
         solution: ("8204", "1089"),
         example_solutions: vec![("8108", "1242")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/21)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp::Ordering;
 use std::collections::{HashMap, VecDeque};
 
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Keypad Conundrum",
         solution: ("163086", "198466286401228"),
         example_solutions: vec![("126384", "0")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

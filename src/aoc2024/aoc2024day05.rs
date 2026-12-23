@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/5)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::collections::HashMap;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Print Queue",
         solution: ("5639", "5273"),
         example_solutions: vec![("143", "123")],
+        solve_method: SolveMethod::Manual,
     }
 }
 

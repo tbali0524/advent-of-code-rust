@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2017/day/24)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp;
 use std::collections::{HashMap, HashSet};
 
@@ -11,6 +11,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Electromagnetic Moat",
         solution: ("1656", "1642"),
         example_solutions: vec![("31", "19")],
+        solve_method: SolveMethod::ManualTranslated,
     }
 }
 

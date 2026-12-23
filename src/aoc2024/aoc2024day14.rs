@@ -1,6 +1,6 @@
 //! [aoc](https://adventofcode.com/2024/day/14)
 
-use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult};
+use crate::aoc::{PuzzleInput, PuzzleMetaData, PuzzleResult, SolveMethod};
 use std::cmp::Ordering;
 
 pub fn metadata() -> PuzzleMetaData<'static> {
@@ -10,6 +10,7 @@ pub fn metadata() -> PuzzleMetaData<'static> {
         title: "Restroom Redoubt",
         solution: ("229069152", "7383"),
         example_solutions: vec![("12", "0")],
+        solve_method: SolveMethod::ManualUsingHint,
     }
 }
 

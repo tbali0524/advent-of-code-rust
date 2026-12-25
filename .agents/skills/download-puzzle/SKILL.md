@@ -19,13 +19,13 @@ Detailed steps below.
 - For the AoC URLs the Day is not padded to two digits, but it is padded in the local filename conventions.
 - The __User__ must be logged in.
 - The user is logged in if the page has a `[Log Out]` menu item in the top row, and not logged in if it has a `[Log In]` menu item.
-- Check if there is a saved session cookie in `.aoc_session_cookie` in the repository root. If yes, send it with the http get request with `Cookie: session=...` header. If not, ask the user to log in manually and save it into that file.
-- Never store print, echo, or store the cookie in any other file, reports, logs, etc. Never commit the cookie in the repo. (The file is already in `.gitignore`.)
+- Check if there is a saved session cookie in `.aoc_session_cookie` in the repository root. If yes, send it with the http get request with `Cookie: session={value}` header. If not, ask the user to log in manually and save it into that file. The file contains only the cookie `{value}`.
+- Never print, echo, or store the cookie in any other file, reports, logs, etc. Never commit the cookie in the repo. (The file is already in `.gitignore`.)
 - Confirm the response is the actual puzzle page and not a login/error page before writing files.
 
 ## Save the puzzle statement to file
 
-- "First check whether the statement file already exists. If it exist and contains both puzzle parts, then skip this step with all substeps altogether. If it exists but contains only Part 1 description, then append Part 2 description to the file if it is already available on the page.
+- First check whether the statement file already exists. If it exists and contains all puzzle parts (both parts except the last day in the season which has only 1 part.), then skip this step entirely. If it exists but contains only Part 1 description, then append Part 2 description to the file if it is already available on the page.
 - Do not copy the page menu, Part 1 description starts from line `--- Day...`. Copy this line as well.
 - If Part 1 is not yet solved, Part 1 description ends before line `To begin, get your puzzle input.`. Do not copy this line.
 - If Part 1 is already solved, Part 1 description ends before line `Your puzzle answer was ...`. Do not copy this line.
@@ -39,14 +39,14 @@ Detailed steps below.
 ## Save the puzzle input and example inputs
 
 - Download the puzzle __input__ from [input](https://adventofcode.com/{YYYY}/day/{D}/input) with no leading zero for day, and save it in a local file. Skip this step if the input file already exists and is non-empty.
-- Read the statement and extract any example inputs and save them in local file(s). Skip this step if the example input file(s) already exist(s) and non-empty.
+- Read the statement and extract any example inputs and save them in local file(s). Skip this step if the example input files already exist and non-empty.
 - Example input naming: `input/{YYYY}/Aoc{YYYY}Day{DD}ex{N}.txt`, numbered in the same order as in the statement.
 - Copy code blocks exactly, preserving internal blank lines/whitespace.
 - Create one file per example and map each to the corresponding example_solutions entry.
 
 ## Logging
 
-- After downloaded a puzzle statement part, append a single line to the log file `agent_log.md`:
+- After downloading a puzzle statement part, append a single line (per part downloaded) to the log file `agent_log.md`:
     - template: `[{date-time}] Downloaded statement Part {N} for [Year {YYYY} Day {DD}](statements/{YYYY}/aoc{YYYY}day{DD}.statement.txt)`, where {N} is the part number.
     - `{date-time}` format is `YYYY-MM-DD HH:MM`.
 

@@ -51,11 +51,6 @@ struct PuzzleCounter {
 pub fn run_puzzles(year: Option<usize>, day: Option<usize>, parallel: bool) -> bool {
     let now = time::Instant::now();
     let mut counter = PuzzleCounter::default();
-    // let mut count_seasons = 0;
-    // let mut count_puzzles = 0;
-    // let mut count_skipped_puzzles = 0;
-    // let mut count_failed_puzzles = 0;
-    // let mut count_examples = 0;
     let mut puzzle_list = Vec::new();
     for (idx_season, season_puzzles) in PUZZLES.iter().enumerate() {
         let season = START_SEASON + idx_season;
@@ -174,7 +169,7 @@ pub fn run_puzzles(year: Option<usize>, day: Option<usize>, parallel: bool) -> b
             ANSI_GREEN,
             counter.manual,
             ANSI_RESET,
-            ANSI_GREEN,
+            ANSI_YELLOW,
             counter.manual_part1,
             ANSI_RESET,
             ANSI_GREEN,

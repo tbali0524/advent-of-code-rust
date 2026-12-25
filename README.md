@@ -1,6 +1,6 @@
 # Advent of Code solutions in Rust by TBali
 
-![rust v1.100](https://shields.io/badge/rust-1.100-blue?logo=rust)
+![rust v1.101](https://shields.io/badge/rust-1.101-blue?logo=rust)
 ![build](https://img.shields.io/github/actions/workflow/status/tbali0524/advent-of-code-rust/qa.yml)
 ![AoC stars](https://img.shields.io/badge/total%20AoC%20⭐-256-green)
 ![license](https://img.shields.io/github/license/tbali0524/advent-of-code-rust)
@@ -10,15 +10,19 @@
 * [Puzzle list](puzzles.md) with topics and my completion status (in Rust)
 * [Results and running times](results.md)
 * [This repo on GitHub](https://github.com/tbali0524/advent-of-code-rust)
-* [My AoC solutions in PHP](https://github.com/tbali0524/advent-of-code-solutions) (complete 10 seasons, 538⭐)
+* [My AoC solutions in PHP](https://github.com/tbali0524/advent-of-code-solutions) (complete 10 + partial 2 seasons, 538⭐)
 
 This repo contains my AoC solutions in Rust and a simple CLI runner.
 
-* The first 9 seasons I originally solved (manually) in PHP, and later rewrote (manually) some solutions (~3.5 seasons) in Rust.
+* The first 9 seasons I originally solved (manually) in PHP.
+    * Later I rewrote (manually) some of these solutions (~3.5 seasons) in Rust.
+    * I used AI to solve the remaining untranslated puzzles to Rust.
 * In seasons 2024 and 2025 I solved the puzzles first (manually) in Rust (and rewrote them manually in PHP later).
-* In season 2026 I solved some puzzles manually and after the season close I started to experiment with agentic coding.
+* In season 2026 I solved some puzzles (16 stars) manually in PHP
+and after the season close I started to experiment with agentic coding in Rust.
+* Solution reports are AI-generated based on the slution code (either manual or AI-solved).
 
-## Usage
+## Common usage
 
 ```sh
 # -- setup
@@ -66,7 +70,7 @@ cargo clean
 
 See also the [justfile](./justfile) for possible usage.
 
-## Adding a new solution
+## Adding a new solution manually
 
 * for puzzle year `YYYY`, day `DD`:
 * add puzzle input in `input/YYYY/AocYYYYDayDD.txt` and example inputs in `...exX.txt`
@@ -86,3 +90,5 @@ The repo contains generic [instructions](./AGENTS.md) and some specific skills f
 
 * [solve-puzzle](.agents/skills/solve-puzzle/SKILL.md)
 * [download-puzzle](.agents/skills/download-puzzle/SKILL.md)
+
+There is a build script to generate symlinks for other locations such as `.claude/`

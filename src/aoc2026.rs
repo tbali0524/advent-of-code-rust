@@ -17,9 +17,9 @@ pub mod aoc2026day12;
 pub const PUZZLES: crate::aoc::Season = [
     Some((aoc2026day01::metadata, aoc2026day01::solve)),
     Some((aoc2026day02::metadata, aoc2026day02::solve)),
-    None, // Some((aoc2026day03::metadata, aoc2026day03::solve)),
-    None, // Some((aoc2026day04::metadata, aoc2026day04::solve)),
-    None, // Some((aoc2026day05::metadata, aoc2026day05::solve)),
+    Some((aoc2026day03::metadata, aoc2026day03::solve)),
+    Some((aoc2026day04::metadata, aoc2026day04::solve)),
+    Some((aoc2026day05::metadata, aoc2026day05::solve)),
     None, // Some((aoc2026day06::metadata, aoc2026day06::solve)),
     None, // Some((aoc2026day07::metadata, aoc2026day07::solve)),
     None, // Some((aoc2026day08::metadata, aoc2026day08::solve)),

@@ -1,6 +1,6 @@
 //! Helper module to run any puzzle solution.
 
-use super::ansi::{ANSI_GREEN, ANSI_RED, ANSI_RESET, ANSI_YELLOW};
+use super::ansi::{ANSI_GREEN, ANSI_LIGHT_CYAN, ANSI_RED, ANSI_RESET, ANSI_YELLOW};
 use super::{DURATION_THRESHOLD_MILLIS, PUZZLES_TO_SKIP, SKIP_SLOW};
 use super::{MAX_DAYS, MAX_DAYS_FROM_2025, PUZZLES, START_SEASON};
 use super::{PuzzleError, PuzzleExpected, PuzzleMetaData, SolveMethod, Solver};
@@ -151,16 +151,22 @@ pub fn run_puzzles(year: Option<usize>, day: Option<usize>, parallel: bool) -> b
         String::new()
     };
     println!(
-        "====== Total: === Time: {:5} ms,  {} season{}, {}{}{} puzzle{}{}, {} example{}",
+        "====== Total: === Time: {}{:5} ms{},  {}{}{} season{}, {}{}{} puzzle{}{}, {}{}{} example{}",
+        ANSI_LIGHT_CYAN,
         elapsed.as_millis(),
+        ANSI_RESET,
+        ANSI_LIGHT_CYAN,
         counter.seasons,
+        ANSI_RESET,
         get_plural(counter.seasons),
         ANSI_GREEN,
         counter.puzzles,
         ANSI_RESET,
         get_plural(counter.puzzles),
         msg_skip_fail,
+        ANSI_LIGHT_CYAN,
         counter.examples,
+        ANSI_RESET,
         get_plural(counter.examples),
     );
     if day.is_none() {
@@ -172,7 +178,7 @@ pub fn run_puzzles(year: Option<usize>, day: Option<usize>, parallel: bool) -> b
             ANSI_YELLOW,
             counter.manual_part1,
             ANSI_RESET,
-            ANSI_GREEN,
+            ANSI_LIGHT_CYAN,
             counter.manual_using_hint,
             ANSI_RESET,
             ANSI_GREEN,
@@ -180,20 +186,22 @@ pub fn run_puzzles(year: Option<usize>, day: Option<usize>, parallel: bool) -> b
             ANSI_RESET,
         );
         println!(
-            "                         with AI:  {}{:2}{} automated, {}{:2}{} AI-assisted, {}{:2}{} AI-translated. Unsolved: {}{}{}, Total: {}",
-            ANSI_GREEN,
+            "                         with AI:  {}{:2}{} automated, {}{:2}{} AI-assisted, {}{:2}{} AI-translated. Unsolved: {}{}{}, Total: {}{}{}",
+            ANSI_LIGHT_CYAN,
             counter.ai_solved,
             ANSI_RESET,
-            ANSI_GREEN,
+            ANSI_LIGHT_CYAN,
             counter.ai_assisted,
             ANSI_RESET,
-            ANSI_GREEN,
+            ANSI_LIGHT_CYAN,
             counter.ai_translated,
             ANSI_RESET,
             ANSI_YELLOW,
             counter.not_solved,
             ANSI_RESET,
+            ANSI_LIGHT_CYAN,
             counter.total,
+            ANSI_RESET,
         );
     }
     println!();
@@ -229,18 +237,24 @@ pub fn run_puzzle(puzzle: &PuzzleMetaData, solve: Solver, to_skip: bool) -> (boo
     }
     let elapsed = now.elapsed();
     let threshold = time::Duration::from_millis(DURATION_THRESHOLD_MILLIS);
-    let (msg_pre, msg_post) = if elapsed >= threshold {
-        (ANSI_YELLOW, ANSI_RESET)
+    let msg_ai = if puzzle.solve_method == SolveMethod::AISolved {
+        format!("{ANSI_LIGHT_CYAN}[AI]{ANSI_RESET}")
     } else {
-        ("", "")
+        "====".to_string()
+    };
+    let msg_pre = if elapsed >= threshold {
+        ANSI_YELLOW
+    } else {
+        ANSI_LIGHT_CYAN
     };
     let message = format!(
-        "=== AoC {} Day {:2} ===== [time: {}{:5} ms{}] : {}\n{}\n",
+        "=== AoC {} Day {:2} {} [time: {}{:5} ms{}] : {}\n{}\n",
         puzzle.year,
         puzzle.day,
+        msg_ai,
         msg_pre,
         elapsed.as_millis(),
-        msg_post,
+        ANSI_RESET,
         puzzle.title,
         all_message,
     );

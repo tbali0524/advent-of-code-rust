@@ -35,31 +35,31 @@
 
 |Done?|Year|Day| Title                                    | Topics                                                  |
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
-|  +  |2015|  1|Not Quite Lisp                            |                                                         |
-|  +  |2015|  2|I Was Told There Would Be No Math         |                                                         |
-|  +  |2015|  3|Perfectly Spherical Houses in a Vacuum    |walk simulation                                          |
-|  +  |2015|  4|The Ideal Stocking Stuffer                |                                                         |
-|  +  |2015|  5|Doesn't He Have Intern-Elves For This?    |string validation                                        |
-|  +  |2015|  6|Probably a Fire Hazard                    |                                                         |
-|  +  |2015|  7|Some Assembly Required                    |circuit emulation, tree graph                            |
-|  +  |2015|  8|Matchsticks                               |                                                         |
-|  +  |2015|  9|All in a Single Night                     |permutations, Heap's algorithm, Hamiltonian paths, graph |
-|  +  |2015| 10|Elves Look, Elves Say                     |Conway's look-and-say sequence, simulation               |
-|  +  |2015| 11|Corporate Policy                          |string validation                                        |
-|  +  |2015| 12|JSAbacusFramework .io                     |recursive walk of json object                            |
-|  +  |2015| 13|Knights of the Dinner Table               |permutations, Heap's algorithm, Hamiltonian circle, graph|
-|  +  |2015| 14|Reindeer Olympics                         |                                                         |
-|  +  |2015| 15|Science for Hungry People                 |                                                         |
-|  +  |2015| 16|Aunt Sue                                  |find matching object based on properties                 |
-|  +  |2015| 17|No Such Thing as Too Much                 |combinations                                             |
-|  +  |2015| 18|Like a GIF For Your Yard                  |Conway's Game of Life, simulation                        |
-|  +  |2015| 19|Medicine for Rudolph                      |DFS, graph                                               |
-|  +  |2015| 20|Infinite Elves and Infinite Houses        |prime factorization, sigma function, sum-of-divisors func|
-|  +  |2015| 21|RPG Simulator 20XX                        |game simulation                                          |
-|  +  |2015| 22|Wizard Simulator 20XX                     |game simulation, DFS, graph, priority queue              |
-|  +  |2015| 23|Opening the Turing Lock                   |assembly simulation                                      |
-|  +  |2015| 24|It Hangs in the Balance                   |                                                         |
-|  +  |2015| 25|Let It Snow                               |LCG, linear congruence                                   |
+| + t |2015|  1|Not Quite Lisp                            |                                                         |
+| + t |2015|  2|I Was Told There Would Be No Math         |                                                         |
+| + t |2015|  3|Perfectly Spherical Houses in a Vacuum    |walk simulation                                          |
+| + t |2015|  4|The Ideal Stocking Stuffer                |                                                         |
+| + t |2015|  5|Doesn't He Have Intern-Elves For This?    |string validation                                        |
+| + t |2015|  6|Probably a Fire Hazard                    |                                                         |
+| + t |2015|  7|Some Assembly Required                    |circuit emulation, tree graph                            |
+| + t |2015|  8|Matchsticks                               |                                                         |
+| + t |2015|  9|All in a Single Night                     |permutations, Heap's algorithm, Hamiltonian paths, graph |
+| + t |2015| 10|Elves Look, Elves Say                     |Conway's look-and-say sequence, simulation               |
+| + t |2015| 11|Corporate Policy                          |string validation                                        |
+| + t |2015| 12|JSAbacusFramework .io                     |recursive walk of json object                            |
+| + t |2015| 13|Knights of the Dinner Table               |permutations, Heap's algorithm, Hamiltonian circle, graph|
+| + t |2015| 14|Reindeer Olympics                         |                                                         |
+| + t |2015| 15|Science for Hungry People                 |                                                         |
+| + t |2015| 16|Aunt Sue                                  |find matching object based on properties                 |
+| + t |2015| 17|No Such Thing as Too Much                 |combinations                                             |
+| + t |2015| 18|Like a GIF For Your Yard                  |Conway's Game of Life, simulation                        |
+| + t |2015| 19|Medicine for Rudolph                      |DFS, graph                                               |
+| + t |2015| 20|Infinite Elves and Infinite Houses        |prime factorization, sigma function, sum-of-divisors func|
+| + t |2015| 21|RPG Simulator 20XX                        |game simulation                                          |
+| + t |2015| 22|Wizard Simulator 20XX                     |game simulation, DFS, graph, priority queue              |
+| + t |2015| 23|Opening the Turing Lock                   |assembly simulation                                      |
+| + t |2015| 24|It Hangs in the Balance                   |                                                         |
+| + t |2015| 25|Let It Snow                               |LCG, linear congruence                                   |
 
 Hint from `subreddit` was used for Day 19.
 
@@ -67,15 +67,15 @@ Hint from `subreddit` was used for Day 19.
 
 |Done?|Year|Day| Title                                    | Topics                                                  |
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
-|  +  |2016|  1|No Time for a Taxicab                     |                                                         |
-|  +  |2016|  2|Bathroom Security                         |walk simulation                                          |
-|  +  |2016|  3|Squares With Three Sides                  |                                                         |
-|  +  |2016|  4|Security Through Obscurity                |                                                         |
-|  +  |2016|  5|How About a Nice Game of Chess?           |                                                         |
-|  +  |2016|  6|Signals and Noise                         |                                                         |
-|  +  |2016|  7|Internet Protocol Version 7               |                                                         |
-|  +  |2016|  8|Two-Factor Authentication                 |simulation                                               |
-|  +  |2016|  9|Explosives in Cyberspace                  |                                                         |
+| + t |2016|  1|No Time for a Taxicab                     |                                                         |
+| + t |2016|  2|Bathroom Security                         |walk simulation                                          |
+| + t |2016|  3|Squares With Three Sides                  |                                                         |
+| + t |2016|  4|Security Through Obscurity                |                                                         |
+| + t |2016|  5|How About a Nice Game of Chess?           |                                                         |
+| + t |2016|  6|Signals and Noise                         |                                                         |
+| + t |2016|  7|Internet Protocol Version 7               |                                                         |
+| + t |2016|  8|Two-Factor Authentication                 |simulation                                               |
+| + t |2016|  9|Explosives in Cyberspace                  |                                                         |
 |  -  |2016| 10|Balance Bots                              |bot simulation                                           |
 |  -  |2016| 11|Radioisotope Thermoelectric Generators    |BFS, beam search                                         |
 |  -  |2016| 12|Leonardo's Monorail                       |assembly simulation                                      |
@@ -85,7 +85,7 @@ Hint from `subreddit` was used for Day 19.
 |  -  |2016| 16|Dragon Checksum                           |                                                         |
 |  -  |2016| 17|Two Steps Forward                         |BFS                                                      |
 |  -  |2016| 18|Like a Rogue                              |                                                         |
-|  +  |2016| 19|An Elephant Named Joseph                  |Josephus problem                                         |
+| + t |2016| 19|An Elephant Named Joseph                  |Josephus problem                                         |
 |  -  |2016| 20|Firewall Rules                            |                                                         |
 |  -  |2016| 21|Scrambled Letters and Hash                |                                                         |
 |  -  |2016| 22|Grid Computing                            |                                                         |
@@ -99,31 +99,31 @@ Hint from `subreddit` was used for Day 19.
 
 |Done?|Year|Day| Title                                    | Topics                                                  |
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
-|  +  |2017|  1|Inverse Captcha                           |                                                         |
-|  +  |2017|  2|Corruption Checksum                       |                                                         |
-|  +  |2017|  3|Spiral Memory                             |                                                         |
-|  +  |2017|  4|High-Entropy Passphrases                  |                                                         |
-|  +  |2017|  5|A Maze of Twisty Trampolines, All Alike   |                                                         |
-|  +  |2017|  6|Memory Reallocation                       |                                                         |
-|  +  |2017|  7|Recursive Circus                          |tree graph, recursion                                    |
-|  +  |2017|  8|I Heard You Like Registers                |assembly simulation                                      |
-|  +  |2017|  9|Stream Processing                         |parsing, state machine                                   |
-|  +  |2017| 10|Knot Hash                                 |                                                         |
-|  +  |2017| 11|Hex Ed                                    |walking simulation on hex grid                           |
-|  +  |2017| 12|Digital Plumber                           |graph, BFS, components                                   |
-|  +  |2017| 13|Packet Scanners                           |                                                         |
-|  +  |2017| 14|Disk Defragmentation                      |flood fill                                               |
-|  +  |2017| 15|Dueling Generators                        |                                                         |
-|  +  |2017| 16|Permutation Promenade                     |simulation, cycle detection                              |
-|  +  |2017| 17|Spinlock                                  |circular linked list                                     |
-|  +  |2017| 18|Duet                                      |assembly simulation, coroutines                          |
-|  +  |2017| 19|A Series of Tubes                         |walking simulation                                       |
-|  +  |2017| 20|Particle Swarm                            |simulation                                               |
-|  +  |2017| 21|Fractal Art                               |image transformation                                     |
-|  +  |2017| 22|Sporifica Virus                           |walking simulation                                       |
-|  +  |2017| 23|Coprocessor Conflagration                 |assembly simulation                                      |
-|  +  |2017| 24|Electromagnetic Moat                      |BFS                                                      |
-|  +  |2017| 25|The Halting Problem                       |Turing machine                                           |
+| + t |2017|  1|Inverse Captcha                           |                                                         |
+| + t |2017|  2|Corruption Checksum                       |                                                         |
+| + t |2017|  3|Spiral Memory                             |                                                         |
+| + t |2017|  4|High-Entropy Passphrases                  |                                                         |
+| + t |2017|  5|A Maze of Twisty Trampolines, All Alike   |                                                         |
+| + t |2017|  6|Memory Reallocation                       |                                                         |
+| + t |2017|  7|Recursive Circus                          |tree graph, recursion                                    |
+| + t |2017|  8|I Heard You Like Registers                |assembly simulation                                      |
+| + t |2017|  9|Stream Processing                         |parsing, state machine                                   |
+| + t |2017| 10|Knot Hash                                 |                                                         |
+| + t |2017| 11|Hex Ed                                    |walking simulation on hex grid                           |
+| + t |2017| 12|Digital Plumber                           |graph, BFS, components                                   |
+| + t |2017| 13|Packet Scanners                           |                                                         |
+| + t |2017| 14|Disk Defragmentation                      |flood fill                                               |
+| + t |2017| 15|Dueling Generators                        |                                                         |
+| + t |2017| 16|Permutation Promenade                     |simulation, cycle detection                              |
+| + t |2017| 17|Spinlock                                  |circular linked list                                     |
+| + t |2017| 18|Duet                                      |assembly simulation, coroutines                          |
+| + t |2017| 19|A Series of Tubes                         |walking simulation                                       |
+| + t |2017| 20|Particle Swarm                            |simulation                                               |
+| + t |2017| 21|Fractal Art                               |image transformation                                     |
+| + t |2017| 22|Sporifica Virus                           |walking simulation                                       |
+| + t |2017| 23|Coprocessor Conflagration                 |assembly simulation                                      |
+| + t |2017| 24|Electromagnetic Moat                      |BFS                                                      |
+| + t |2017| 25|The Halting Problem                       |Turing machine                                           |
 
 Hint from `subreddit` was used for Day 23 Part 2.
 
@@ -131,7 +131,7 @@ Hint from `subreddit` was used for Day 23 Part 2.
 
 |Done?|Year|Day| Title                                    | Topics                                                  |
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
-|  +  |2018|  1|Chronal Calibration                       |                                                         |
+| + t |2018|  1|Chronal Calibration                       |                                                         |
 |  -  |2018|  2|Inventory Management System               |                                                         |
 |  -  |2018|  3|No Matter How You Slice It                |                                                         |
 |  -  |2018|  4|Repose Record                             |                                                         |
@@ -163,7 +163,7 @@ Hint from `subreddit` was used for Day 23 part 2.
 
 |Done?|Year|Day| Title                                    | Topics                                                  |
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
-|  +  |2019|  1|The Tyranny of the Rocket Equation        |                                                         |
+| + t |2019|  1|The Tyranny of the Rocket Equation        |                                                         |
 |  -  |2019|  2|1202 Program Alarm                        |assembly simulation                                      |
 |  -  |2019|  3|Crossed Wires                             |walking simulation                                       |
 |  -  |2019|  4|Secure Container                          |                                                         |
@@ -195,7 +195,7 @@ Hint from `subreddit` was used for Day 14, 16, 18, 21 and 22 (all for part 2 onl
 
 |Done?|Year|Day| Title                                    | Topics                                                  |
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
-|  +  |2020|  1|Report Repair                             |                                                         |
+| + t |2020|  1|Report Repair                             |                                                         |
 |  -  |2020|  2|Password Philosophy                       |string validation                                        |
 |  -  |2020|  3|Toboggan Trajectory                       |                                                         |
 |  -  |2020|  4|Passport Processing                       |input parsing, object validation                         |
@@ -227,7 +227,7 @@ Hint from `subreddit` was used for Day 23.
 
 |Done?|Year|Day| Title                                    | Topics                                                  |
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
-|  +  |2021|  1|Sonar Sweep                               |                                                         |
+| + t |2021|  1|Sonar Sweep                               |                                                         |
 |  -  |2021|  2|Dive!                                     |walking simulation                                       |
 |  -  |2021|  3|Binary Diagnostic                         |                                                         |
 |  -  |2021|  4|Giant Squid                               |Bingo simulation                                         |
@@ -259,7 +259,7 @@ No external hint was used in this season.
 
 |Done?|Year|Day| Title                                    | Topics                                                  |
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
-|  +  |2022|  1|Calorie Counting                          |                                                         |
+| + t |2022|  1|Calorie Counting                          |                                                         |
 |  -  |2022|  2|Rock Paper Scissors                       |                                                         |
 |  -  |2022|  2|Rucksack Reorganization                   |                                                         |
 |  -  |2022|  4|Camp Cleanup                              |                                                         |
@@ -291,31 +291,31 @@ No external hint was used in this season.
 
 |Done?|Year|Day| Title                                    | Topics                                                  |
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
-|  +  |2023|  1|Trebuchet?!                               |                                                         |
-|  +  |2023|  2|Cube Conundrum                            |                                                         |
-|  +  |2023|  3|Gear Ratios                               |                                                         |
-|  +  |2023|  4|Scratchcards                              |                                                         |
-|  +  |2023|  5|If You Give A Seed A Fertilizer           |                                                         |
-|  +  |2023|  6|Wait For It                               |                                                         |
-|  +  |2023|  7|Camel Cards                               |Poker hands                                              |
-|  +  |2023|  8|Haunted Wasteland                         |cycle detection, least common multiple                   |
-|  +  |2023|  9|Mirage Maintenance                        |recursion                                                |
-|  +  |2023| 10|Pipe Maze                                 |enclosed area in loop path                               |
-|  +  |2023| 11|Cosmic Expansion                          |                                                         |
-|  +  |2023| 12|Hot Springs                               |recursion, memoization                                   |
-|  +  |2023| 13|Point of Incidence                        |                                                         |
-|  +  |2023| 14|Parabolic Reflector Dish                  |cycle detection                                          |
-|  +  |2023| 15|Lens Library                              |                                                         |
-|  +  |2023| 16|The Floor Will Be Lava                    |BFS                                                      |
-|  +  |2023| 17|Clumsy Crucible                           |Dijkstra, priority queue                                 |
-|  +  |2023| 18|Lavaduct Lagoon                           |BFS                                                      |
-|  +  |2023| 19|Aplenty                                   |                                                         |
-|  +  |2023| 20|Pulse Propagation                         |simulation, cycle detection, priority queue              |
-|  +  |2023| 21|Step Counter                              |BFS                                                      |
-|  +  |2023| 22|Sand Slabs                                |simulation                                               |
-|  +  |2023| 23|A Long Walk                               |DFS, BFS, maze compression                               |
-|  +  |2023| 24|Never Tell Me The Odds                    |line intersection                                        |
-|  +  |2023| 25|Snowverload                               |graph components                                         |
+| + t |2023|  1|Trebuchet?!                               |                                                         |
+| + t |2023|  2|Cube Conundrum                            |                                                         |
+| + t |2023|  3|Gear Ratios                               |                                                         |
+| + t |2023|  4|Scratchcards                              |                                                         |
+| + t |2023|  5|If You Give A Seed A Fertilizer           |                                                         |
+| + t |2023|  6|Wait For It                               |                                                         |
+| + t |2023|  7|Camel Cards                               |Poker hands                                              |
+| + t |2023|  8|Haunted Wasteland                         |cycle detection, least common multiple                   |
+| + t |2023|  9|Mirage Maintenance                        |recursion                                                |
+| + t |2023| 10|Pipe Maze                                 |enclosed area in loop path                               |
+| + t |2023| 11|Cosmic Expansion                          |                                                         |
+| + t |2023| 12|Hot Springs                               |recursion, memoization                                   |
+| + t |2023| 13|Point of Incidence                        |                                                         |
+| + t |2023| 14|Parabolic Reflector Dish                  |cycle detection                                          |
+| + t |2023| 15|Lens Library                              |                                                         |
+| + t |2023| 16|The Floor Will Be Lava                    |BFS                                                      |
+| + t |2023| 17|Clumsy Crucible                           |Dijkstra, priority queue                                 |
+| + t |2023| 18|Lavaduct Lagoon                           |BFS                                                      |
+| + t |2023| 19|Aplenty                                   |                                                         |
+| + t |2023| 20|Pulse Propagation                         |simulation, cycle detection, priority queue              |
+| + t |2023| 21|Step Counter                              |BFS                                                      |
+| + t |2023| 22|Sand Slabs                                |simulation                                               |
+| + t |2023| 23|A Long Walk                               |DFS, BFS, maze compression                               |
+| + t |2023| 24|Never Tell Me The Odds                    |line intersection                                        |
+| + t |2023| 25|Snowverload                               |graph components                                         |
 
 Hint from `subreddit` was used for Day 12 part 2, Day 24 part 2 and Day 25.
 
@@ -374,9 +374,9 @@ Hint from `subreddit` was used for Day 14 part 2 (what shape to look for).
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
 |  +  |2026|  1|Dusty Shed                                |                                                         |
 |  +  |2026|  2|Fulminating Farmland                      |                                                         |
-|  -  |2026|  3|Foggy Forest                              |                                                         |
-|  -  |2026|  4|Perilous Pier                             |                                                         |
-|  -  |2026|  5|Rhythmic Factory                          |                                                         |
+|ai-s |2026|  3|Foggy Forest                              |                                                         |
+|ai-s |2026|  4|Perilous Pier                             |                                                         |
+|ai-s |2026|  5|Rhythmic Factory                          |                                                         |
 |  -  |2026|  6|Obscured Airfield                         |                                                         |
 |  -  |2026|  7|Lava Flows                                |                                                         |
 |  -  |2026|  8|Word Pass                                 |                                                         |

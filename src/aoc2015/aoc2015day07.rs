@@ -41,6 +41,7 @@ struct Gate {
     value: Option<ItemType>,
 }
 
+#[expect(clippy::try_from_instead_of_from_str)]
 impl TryFrom<&str> for Gate {
     type Error = PuzzleError;
 

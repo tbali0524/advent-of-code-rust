@@ -41,6 +41,7 @@ pub type Puzzle<'a> = (MetaData<'a>, Solver);
 /// The array of the implemented puzzles, used by the [`PUZZLES`] constant in this (`aoc`) module.
 pub type Season<'a> = [Option<Puzzle<'a>>; MAX_DAYS];
 
+#[derive(PartialEq)]
 pub enum SolveMethod {
     NotSolved,
     ManualPart1,

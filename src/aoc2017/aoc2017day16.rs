@@ -111,6 +111,7 @@ struct Command {
     op2s: Option<char>,
 }
 
+#[expect(clippy::try_from_instead_of_from_str)]
 impl TryFrom<&str> for Command {
     type Error = PuzzleError;
 

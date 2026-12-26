@@ -18,10 +18,10 @@ This repo contains my AoC solutions in Rust and a simple CLI runner.
     * Later I rewrote (manually) some of these solutions (~3.5 seasons) in Rust.
     * Later I used AI to translate some of the remaining PHP solutions to Rust.
     * Later I used AI to solve some of the remaining untranslated puzzles in Rust.
-* In seasons 2024 and 2025 I solved the puzzles first (manually) in Rust and rewrote them manually in PHP later.
+* In seasons 2024 and 2025 I solved the puzzles first (manually) in Rust and later rewrote them manually in PHP.
 * In season 2026:
     * I solved some puzzles (16 stars) first manually in PHP.
-    * I also used AI to translate them to Rust or to solve them in Rust
+    * I also used AI to translate them to Rust or to solve them in Rust.
 * Solution reports are AI-generated based on the solution code (either manual, AI-solved or AI-translated).
 
 ## Common usage
@@ -58,7 +58,7 @@ target/release/aoc
 target/release/aoc 2026
 target/release/aoc 2026 1
 cargo run --release
-# -- shortcut run (Windows)
+# -- shortcut run after build (Windows)
 ./aoc.bat
 ./aoc.bat 2026
 ./aoc.bat 2026 1

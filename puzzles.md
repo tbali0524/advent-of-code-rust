@@ -5,18 +5,18 @@
 |Year         |Status                                                       |
 |-------------|:------------------------------------------------------------|
 |[2015](#2015)|![-](https://img.shields.io/badge/stars%20⭐-50-green)       |
-|[2016](#2016)|![-](https://img.shields.io/badge/stars%20⭐-20-yellow)      |
+|[2016](#2016)|![-](https://img.shields.io/badge/stars%20⭐-50-green)       |
 |[2017](#2017)|![-](https://img.shields.io/badge/stars%20⭐-50-green)       |
-|[2018](#2018)|![-](https://img.shields.io/badge/stars%20⭐-2-red)          |
-|[2019](#2019)|![-](https://img.shields.io/badge/stars%20⭐-2-red)          |
-|[2020](#2020)|![-](https://img.shields.io/badge/stars%20⭐-2-red)          |
-|[2021](#2021)|![-](https://img.shields.io/badge/stars%20⭐-2-red)          |
-|[2022](#2022)|![-](https://img.shields.io/badge/stars%20⭐-2-red)          |
+|[2018](#2018)|![-](https://img.shields.io/badge/stars%20⭐-50-green)       |
+|[2019](#2019)|![-](https://img.shields.io/badge/stars%20⭐-50-green)       |
+|[2020](#2020)|![-](https://img.shields.io/badge/stars%20⭐-50-green)       |
+|[2021](#2021)|![-](https://img.shields.io/badge/stars%20⭐-50-green)       |
+|[2022](#2022)|![-](https://img.shields.io/badge/stars%20⭐-50-green)       |
 |[2023](#2023)|![-](https://img.shields.io/badge/stars%20⭐-50-green)       |
 |[2024](#2024)|![-](https://img.shields.io/badge/stars%20⭐-50-green)       |
 |[2025](#2025)|![-](https://img.shields.io/badge/stars%20⭐-22-yellow)      |
-|[2026](#2026)|![-](https://img.shields.io/badge/stars%20⭐-4-yellow)       |
-|__Total__    |![total](https://img.shields.io/badge/stars%20⭐-256-green)  |
+|[2026](#2026)|![-](https://img.shields.io/badge/stars%20⭐-10-yellow)      |
+|__Total__    |![total](https://img.shields.io/badge/stars%20⭐-532-green)  |
 
 ## Legend
 
@@ -25,9 +25,9 @@
 - `+`   : solved manually, both parts
 - `+ h` : solved manually, using human hint
 - `+ t` : solved manually, by translating the (manual) PHP solution
-- `ai-s`: solved by AI agent autonomously
-- `ai-a`: solved with some AI assistance
-- `ai-t`: AI-translated the (manual) PHP solution
+- `ai t`: ai translated the (manual) PHP solution
+- `ai a`: solved with some AI assistance
+- `ai s`: solved by AI agent autonomously
 
 ## Puzzles
 
@@ -76,22 +76,22 @@ Hint from `subreddit` was used for Day 19.
 | + t |2016|  7|Internet Protocol Version 7               |                                                         |
 | + t |2016|  8|Two-Factor Authentication                 |simulation                                               |
 | + t |2016|  9|Explosives in Cyberspace                  |                                                         |
-|  -  |2016| 10|Balance Bots                              |bot simulation                                           |
-|  -  |2016| 11|Radioisotope Thermoelectric Generators    |BFS, beam search                                         |
-|  -  |2016| 12|Leonardo's Monorail                       |assembly simulation                                      |
-|  -  |2016| 13|A Maze of Twisty Little Cubicles          |BFS                                                      |
-|  -  |2016| 14|One-Time Pad                              |                                                         |
-|  -  |2016| 15|Timing is Everything                      |Chinese Remainder Theorem                                |
-|  -  |2016| 16|Dragon Checksum                           |                                                         |
-|  -  |2016| 17|Two Steps Forward                         |BFS                                                      |
-|  -  |2016| 18|Like a Rogue                              |                                                         |
+|ai t |2016| 10|Balance Bots                              |bot simulation                                           |
+|ai t |2016| 11|Radioisotope Thermoelectric Generators    |BFS, beam search                                         |
+|ai t |2016| 12|Leonardo's Monorail                       |assembly simulation                                      |
+|ai t |2016| 13|A Maze of Twisty Little Cubicles          |BFS                                                      |
+|ai t |2016| 14|One-Time Pad                              |                                                         |
+|ai t |2016| 15|Timing is Everything                      |Chinese Remainder Theorem                                |
+|ai t |2016| 16|Dragon Checksum                           |                                                         |
+|ai t |2016| 17|Two Steps Forward                         |BFS                                                      |
+|ai t |2016| 18|Like a Rogue                              |                                                         |
 | + t |2016| 19|An Elephant Named Joseph                  |Josephus problem                                         |
-|  -  |2016| 20|Firewall Rules                            |                                                         |
-|  -  |2016| 21|Scrambled Letters and Hash                |                                                         |
-|  -  |2016| 22|Grid Computing                            |                                                         |
-|  -  |2016| 23|Safe Cracking                             |assembly simulation                                      |
-|  -  |2016| 24|Air Duct Spelunking                       |BFS                                                      |
-|  -  |2016| 25|Clock Signal                              |assembly simulation                                      |
+|ai t |2016| 20|Firewall Rules                            |                                                         |
+|ai t |2016| 21|Scrambled Letters and Hash                |                                                         |
+|ai t |2016| 22|Grid Computing                            |                                                         |
+|ai t |2016| 23|Safe Cracking                             |assembly simulation                                      |
+|ai t |2016| 24|Air Duct Spelunking                       |BFS                                                      |
+|ai t |2016| 25|Clock Signal                              |assembly simulation                                      |
 
 Hint from `subreddit` was used for Day 19.
 
@@ -132,30 +132,30 @@ Hint from `subreddit` was used for Day 23 Part 2.
 |Done?|Year|Day| Title                                    | Topics                                                  |
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
 | + t |2018|  1|Chronal Calibration                       |                                                         |
-|  -  |2018|  2|Inventory Management System               |                                                         |
-|  -  |2018|  3|No Matter How You Slice It                |                                                         |
-|  -  |2018|  4|Repose Record                             |                                                         |
-|  -  |2018|  5|Alchemical Reduction                      |                                                         |
-|  -  |2018|  6|Chronal Coordinates                       |                                                         |
-|  -  |2018|  7|The Sum of Its Parts                      |job scheduling                                           |
-|  -  |2018|  8|Memory Maneuver                           |tree graph                                               |
-|  -  |2018|  9|Marble Mania                              |circular linked list                                     |
-|  -  |2018| 10|The Stars Align                           |simulation                                               |
-|  -  |2018| 11|Chronal Charge                            |dynamic programming, sum of rectangle grid               |
-|  -  |2018| 12|Subterranean Sustainability               |simulation, cycle detection                              |
-|  -  |2018| 13|Mine Cart Madness                         |walk simulation                                          |
-|  -  |2018| 14|Chocolate Charts                          |                                                         |
-|  -  |2018| 15|Beverage Bandits                          |game simulation                                          |
-|  -  |2018| 16|Chronal Classification                    |assembly simulation, matching in bipartite graph         |
-|  -  |2018| 17|Reservoir Research                        |simulation                                               |
-|  -  |2018| 18|Settlers of The North Pole                |Conway's Game of Life, simulation, cycle detection       |
-|  -  |2018| 19|Go With The Flow                          |assembly simulation, reverse engineering                 |
-|  -  |2018| 20|A Regular Map                             |BFS, string parsing                                      |
-|  -  |2018| 21|Chronal Conversion                        |assembly simulation, reverse engineering                 |
-|  -  |2018| 22|Mode Maze                                 |pathfinding, A-Star (A*)                                 |
-|  -  |2018| 23|Experimental Emergency Teleportation      |priority queue                                           |
-|  -  |2018| 24|Immune System Simulator 20XX              |string parsing, game simulation                          |
-|  -  |2018| 25|Four-Dimensional Adventure                |BFS, graph components                                    |
+|ai t |2018|  2|Inventory Management System               |                                                         |
+|ai t |2018|  3|No Matter How You Slice It                |                                                         |
+|ai t |2018|  4|Repose Record                             |                                                         |
+|ai t |2018|  5|Alchemical Reduction                      |                                                         |
+|ai t |2018|  6|Chronal Coordinates                       |                                                         |
+|ai t |2018|  7|The Sum of Its Parts                      |job scheduling                                           |
+|ai t |2018|  8|Memory Maneuver                           |tree graph                                               |
+|ai t |2018|  9|Marble Mania                              |circular linked list                                     |
+|ai t |2018| 10|The Stars Align                           |simulation                                               |
+|ai t |2018| 11|Chronal Charge                            |dynamic programming, sum of rectangle grid               |
+|ai t |2018| 12|Subterranean Sustainability               |simulation, cycle detection                              |
+|ai t |2018| 13|Mine Cart Madness                         |walk simulation                                          |
+|ai t |2018| 14|Chocolate Charts                          |                                                         |
+|ai t |2018| 15|Beverage Bandits                          |game simulation                                          |
+|ai t |2018| 16|Chronal Classification                    |assembly simulation, matching in bipartite graph         |
+|ai t |2018| 17|Reservoir Research                        |simulation                                               |
+|ai t |2018| 18|Settlers of The North Pole                |Conway's Game of Life, simulation, cycle detection       |
+|ai t |2018| 19|Go With The Flow                          |assembly simulation, reverse engineering                 |
+|ai t |2018| 20|A Regular Map                             |BFS, string parsing                                      |
+|ai t |2018| 21|Chronal Conversion                        |assembly simulation, reverse engineering                 |
+|ai t |2018| 22|Mode Maze                                 |pathfinding, A-Star (A*)                                 |
+|ai t |2018| 23|Experimental Emergency Teleportation      |priority queue                                           |
+|ai t |2018| 24|Immune System Simulator 20XX              |string parsing, game simulation                          |
+|ai t |2018| 25|Four-Dimensional Adventure                |BFS, graph components                                    |
 
 Hint from `subreddit` was used for Day 23 part 2.
 
@@ -164,30 +164,30 @@ Hint from `subreddit` was used for Day 23 part 2.
 |Done?|Year|Day| Title                                    | Topics                                                  |
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
 | + t |2019|  1|The Tyranny of the Rocket Equation        |                                                         |
-|  -  |2019|  2|1202 Program Alarm                        |assembly simulation                                      |
-|  -  |2019|  3|Crossed Wires                             |walking simulation                                       |
-|  -  |2019|  4|Secure Container                          |                                                         |
-|  -  |2019|  5|Sunny with a Chance of Asteroids          |assembly simulation                                      |
-|  -  |2019|  6|Universal Orbit Map                       |tree graph                                               |
-|  -  |2019|  7|Amplification Circuit                     |concurrent simulation, permutations, Heap's algorithm    |
-|  -  |2019|  8|Space Image Format                        |                                                         |
-|  -  |2019|  9|Sensor Boost                              |assembly simulation                                      |
-|  -  |2019| 10|Monitoring Station                        |                                                         |
-|  -  |2019| 11|Space Police                              |assembly simulation                                      |
-|  -  |2019| 12|The N-Body Problem                        |simulation                                               |
-|  -  |2019| 13|Care Package                              |assembly simulation, game simulation                     |
-|  -  |2019| 14|Space Stoichiometry                       |binary search                                            |
-|  -  |2019| 15|Oxygen System                             |assembly simulation, BFS                                 |
-|  -  |2019| 16|Flawed Frequency Transmission             |                                                         |
-|  -  |2019| 17|Set and Forget                            |assembly simulation                                      |
-|  -  |2019| 18|Many-Worlds Interpretation                |BFS                                                      |
-|  -  |2019| 19|Tractor Beam                              |assembly simulation                                      |
-|  -  |2019| 20|Donut Maze                                |parsing, BFS                                             |
-|  -  |2019| 21|Springdroid Adventure                     |assembly simulation (with camera output)                 |
-|  -  |2019| 22|Slam Shuffle                              |card deck simulation, modular arithmetics, LCF           |
-|  -  |2019| 23|Category Six                              |assembly simulation                                      |
-|  -  |2019| 24|Planet of Discord                         |                                                         |
-|  -  |2019| 25|Cryostasis                                |assembly simulation, interactive fiction                 |
+|ai t |2019|  2|1202 Program Alarm                        |assembly simulation                                      |
+|ai t |2019|  3|Crossed Wires                             |walking simulation                                       |
+|ai t |2019|  4|Secure Container                          |                                                         |
+|ai t |2019|  5|Sunny with a Chance of Asteroids          |assembly simulation                                      |
+|ai t |2019|  6|Universal Orbit Map                       |tree graph                                               |
+|ai t |2019|  7|Amplification Circuit                     |concurrent simulation, permutations, Heap's algorithm    |
+|ai t |2019|  8|Space Image Format                        |                                                         |
+|ai t |2019|  9|Sensor Boost                              |assembly simulation                                      |
+|ai t |2019| 10|Monitoring Station                        |                                                         |
+|ai t |2019| 11|Space Police                              |assembly simulation                                      |
+|ai t |2019| 12|The N-Body Problem                        |simulation                                               |
+|ai t |2019| 13|Care Package                              |assembly simulation, game simulation                     |
+|ai t |2019| 14|Space Stoichiometry                       |binary search                                            |
+|ai t |2019| 15|Oxygen System                             |assembly simulation, BFS                                 |
+|ai t |2019| 16|Flawed Frequency Transmission             |                                                         |
+|ai t |2019| 17|Set and Forget                            |assembly simulation                                      |
+|ai t |2019| 18|Many-Worlds Interpretation                |BFS                                                      |
+|ai t |2019| 19|Tractor Beam                              |assembly simulation                                      |
+|ai t |2019| 20|Donut Maze                                |parsing, BFS                                             |
+|ai t |2019| 21|Springdroid Adventure                     |assembly simulation (with camera output)                 |
+|ai t |2019| 22|Slam Shuffle                              |card deck simulation, modular arithmetics, LCF           |
+|ai t |2019| 23|Category Six                              |assembly simulation                                      |
+|ai t |2019| 24|Planet of Discord                         |                                                         |
+|ai t |2019| 25|Cryostasis                                |assembly simulation, interactive fiction                 |
 
 Hint from `subreddit` was used for Day 14, 16, 18, 21 and 22 (all for part 2 only).
 
@@ -196,30 +196,30 @@ Hint from `subreddit` was used for Day 14, 16, 18, 21 and 22 (all for part 2 onl
 |Done?|Year|Day| Title                                    | Topics                                                  |
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
 | + t |2020|  1|Report Repair                             |                                                         |
-|  -  |2020|  2|Password Philosophy                       |string validation                                        |
-|  -  |2020|  3|Toboggan Trajectory                       |                                                         |
-|  -  |2020|  4|Passport Processing                       |input parsing, object validation                         |
-|  -  |2020|  5|Binary Boarding                           |                                                         |
-|  -  |2020|  6|Custom Customs                            |                                                         |
-|  -  |2020|  7|Handy Haversacks                          |input parsing                                            |
-|  -  |2020|  8|Handheld Halting                          |assembly simulation                                      |
-|  -  |2020|  9|Encoding Error                            |                                                         |
-|  -  |2020| 10|Adapter Array                             |recursion, memoization                                   |
-|  -  |2020| 11|Seating System                            |Conway's Game of Life, simulation                        |
-|  -  |2020| 12|Rain Risk                                 |walk simulation                                          |
-|  -  |2020| 13|Shuttle Search                            |Chinese Remainder Theorem, Bézout coefficients, GCD, extended Euclidean algorithm|
-|  -  |2020| 14|Docking Data                              |assembly simulation                                      |
-|  -  |2020| 15|Rambunctious Recitation                   |                                                         |
-|  -  |2020| 16|Ticket Translation                        |input parsing, object validation                         |
-|  -  |2020| 17|Conway Cubes                              |Conway's Game of Life, simulation                        |
-|  -  |2020| 18|Operation Order                           |math expression evaluation                               |
-|  -  |2020| 19|Monster Messages                          |context-free grammar, CFG with limited loops             |
-|  -  |2020| 20|Jurassic Jigsaw                           |image transformation, image matching                     |
-|  -  |2020| 21|Allergen Assessment                       |bipartite graph, matching                                |
-|  -  |2020| 22|Crab Combat                               |game simulation, recursion                               |
-|  -  |2020| 23|Crab Cups                                 |game simulation                                          |
-|  -  |2020| 24|Lobby Layout                              |walking simulation on hex grid, Conway's Game of Life    |
-|  -  |2020| 25|Combo Breaker                             |asymmetric key encryption                                |
+|ai t |2020|  2|Password Philosophy                       |string validation                                        |
+|ai t |2020|  3|Toboggan Trajectory                       |                                                         |
+|ai t |2020|  4|Passport Processing                       |input parsing, object validation                         |
+|ai t |2020|  5|Binary Boarding                           |                                                         |
+|ai t |2020|  6|Custom Customs                            |                                                         |
+|ai t |2020|  7|Handy Haversacks                          |input parsing                                            |
+|ai t |2020|  8|Handheld Halting                          |assembly simulation                                      |
+|ai t |2020|  9|Encoding Error                            |                                                         |
+|ai t |2020| 10|Adapter Array                             |recursion, memoization                                   |
+|ai t |2020| 11|Seating System                            |Conway's Game of Life, simulation                        |
+|ai t |2020| 12|Rain Risk                                 |walk simulation                                          |
+|ai t |2020| 13|Shuttle Search                            |Chinese Remainder Theorem, Bézout coefficients, GCD, extended Euclidean algorithm|
+|ai t |2020| 14|Docking Data                              |assembly simulation                                      |
+|ai t |2020| 15|Rambunctious Recitation                   |                                                         |
+|ai t |2020| 16|Ticket Translation                        |input parsing, object validation                         |
+|ai t |2020| 17|Conway Cubes                              |Conway's Game of Life, simulation                        |
+|ai t |2020| 18|Operation Order                           |math expression evaluation                               |
+|ai t |2020| 19|Monster Messages                          |context-free grammar, CFG with limited loops             |
+|ai t |2020| 20|Jurassic Jigsaw                           |image transformation, image matching                     |
+|ai t |2020| 21|Allergen Assessment                       |bipartite graph, matching                                |
+|ai t |2020| 22|Crab Combat                               |game simulation, recursion                               |
+|ai t |2020| 23|Crab Cups                                 |game simulation                                          |
+|ai t |2020| 24|Lobby Layout                              |walking simulation on hex grid, Conway's Game of Life    |
+|ai t |2020| 25|Combo Breaker                             |asymmetric key encryption                                |
 
 Hint from `subreddit` was used for Day 23.
 
@@ -228,30 +228,30 @@ Hint from `subreddit` was used for Day 23.
 |Done?|Year|Day| Title                                    | Topics                                                  |
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
 | + t |2021|  1|Sonar Sweep                               |                                                         |
-|  -  |2021|  2|Dive!                                     |walking simulation                                       |
-|  -  |2021|  3|Binary Diagnostic                         |                                                         |
-|  -  |2021|  4|Giant Squid                               |Bingo simulation                                         |
-|  -  |2021|  5|Hydrothermal Venture                      |                                                         |
-|  -  |2021|  6|Lanternfish                               |simulation                                               |
-|  -  |2021|  7|The Treachery of Whales                   |                                                         |
-|  -  |2021|  8|Seven Segment Search                      |                                                         |
-|  -  |2021|  9|Smoke Basin                               |                                                         |
-|  -  |2021| 10|Syntax Scoring                            |                                                         |
-|  -  |2021| 11|Dumbo Octopus                             |simulation                                               |
-|  -  |2021| 12|Passage Pathing                           |DFS                                                      |
-|  -  |2021| 13|Transparent Origami                       |                                                         |
-|  -  |2021| 14|Extended Polymerization                   |                                                         |
-|  -  |2021| 15|Chiton                                    |pathfinding, A-Star (A*)                                 |
-|  -  |2021| 16|Packet Decoder                            |parsing                                                  |
-|  -  |2021| 17|Trick Shot                                |simulation                                               |
-|  -  |2021| 18|Snailfish                                 |binary tree                                              |
-|  -  |2021| 19|Beacon Scanner                            |vector, matrix, rotations                                |
-|  -  |2021| 20|Trench Map                                |Conway's Game of Life, simulation                        |
-|  -  |2021| 21|Dirac Dice                                |                                                         |
-|  -  |2021| 22|Reactor Reboot                            |                                                         |
-|  -  |2021| 23|Amphipod                                  |Dijkstra, priority queue                                 |
-|  -  |2021| 24|Arithmetic Logic Unit                     |assembly reverse engineering                             |
-|  -  |2021| 25|Sea Cucumber                              |                                                         |
+|ai t |2021|  2|Dive!                                     |walking simulation                                       |
+|ai t |2021|  3|Binary Diagnostic                         |                                                         |
+|ai t |2021|  4|Giant Squid                               |Bingo simulation                                         |
+|ai t |2021|  5|Hydrothermal Venture                      |                                                         |
+|ai t |2021|  6|Lanternfish                               |simulation                                               |
+|ai t |2021|  7|The Treachery of Whales                   |                                                         |
+|ai t |2021|  8|Seven Segment Search                      |                                                         |
+|ai t |2021|  9|Smoke Basin                               |                                                         |
+|ai t |2021| 10|Syntax Scoring                            |                                                         |
+|ai t |2021| 11|Dumbo Octopus                             |simulation                                               |
+|ai t |2021| 12|Passage Pathing                           |DFS                                                      |
+|ai t |2021| 13|Transparent Origami                       |                                                         |
+|ai t |2021| 14|Extended Polymerization                   |                                                         |
+|ai t |2021| 15|Chiton                                    |pathfinding, A-Star (A*)                                 |
+|ai t |2021| 16|Packet Decoder                            |parsing                                                  |
+|ai t |2021| 17|Trick Shot                                |simulation                                               |
+|ai t |2021| 18|Snailfish                                 |binary tree                                              |
+|ai t |2021| 19|Beacon Scanner                            |vector, matrix, rotations                                |
+|ai t |2021| 20|Trench Map                                |Conway's Game of Life, simulation                        |
+|ai t |2021| 21|Dirac Dice                                |                                                         |
+|ai t |2021| 22|Reactor Reboot                            |                                                         |
+|ai t |2021| 23|Amphipod                                  |Dijkstra, priority queue                                 |
+|ai t |2021| 24|Arithmetic Logic Unit                     |assembly reverse engineering                             |
+|ai t |2021| 25|Sea Cucumber                              |                                                         |
 
 No external hint was used in this season.
 
@@ -260,30 +260,30 @@ No external hint was used in this season.
 |Done?|Year|Day| Title                                    | Topics                                                  |
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
 | + t |2022|  1|Calorie Counting                          |                                                         |
-|ai-t |2022|  2|Rock Paper Scissors                       |                                                         |
-|ai-t |2022|  3|Rucksack Reorganization                   |                                                         |
-|ai-t |2022|  4|Camp Cleanup                              |                                                         |
-|ai-t |2022|  5|Supply Stacks                             |                                                         |
-|ai-t |2022|  6|Tuning Trouble                            |                                                         |
-|ai-t |2022|  7|No Space Left On Device                   |                                                         |
-|ai-t |2022|  8|Treetop Tree House                        |                                                         |
-|ai-t |2022|  9|Rope Bridge                               |walk simulation                                          |
-|ai-t |2022| 10|Cathode-Ray Tube                          |assembly simulation                                      |
-|ai-t |2022| 11|Monkey in the Middle                      |game simulation                                          |
-|ai-t |2022| 12|Hill Climbing Algorithm                   |BFS                                                      |
-|ai-t |2022| 13|Distress Signal                           |parsing of recursive list, custom compare                |
-|ai-t |2022| 14|Regolith Reservoir                        |                                                         |
-|ai-t |2022| 15|Beacon Exclusion Zone                     |rectangle difference                                     |
-|ai-t |2022| 16|Proboscidea Volcanium                     |beam search                                              |
-|ai-t |2022| 17|Pyroclastic Flow                          |Tetris simulation, cycle detection                       |
-|ai-t |2022| 18|Boiling Boulders                          |flood fill                                               |
-|ai-t |2022| 19|Not Enough Minerals                       |beam search                                              |
-|ai-t |2022| 20|Grove Positioning System                  |circular linked list                                     |
-|ai-t |2022| 21|Monkey Math                               |tree graph, math expression evaluation                   |
-|ai-t |2022| 22|Monkey Map                                |walking simulation, cube geometry                        |
-|ai-t |2022| 23|Unstable Diffusion                        |walking simulation                                       |
-|ai-t |2022| 24|Blizzard Basin                            |BFS                                                      |
-|ai-t |2022| 25|Full of Hot Air                           |balanced 5-ary numbers                                   |
+|ai t |2022|  2|Rock Paper Scissors                       |                                                         |
+|ai t |2022|  3|Rucksack Reorganization                   |                                                         |
+|ai t |2022|  4|Camp Cleanup                              |                                                         |
+|ai t |2022|  5|Supply Stacks                             |                                                         |
+|ai t |2022|  6|Tuning Trouble                            |                                                         |
+|ai t |2022|  7|No Space Left On Device                   |                                                         |
+|ai t |2022|  8|Treetop Tree House                        |                                                         |
+|ai t |2022|  9|Rope Bridge                               |walk simulation                                          |
+|ai t |2022| 10|Cathode-Ray Tube                          |assembly simulation                                      |
+|ai t |2022| 11|Monkey in the Middle                      |game simulation                                          |
+|ai t |2022| 12|Hill Climbing Algorithm                   |BFS                                                      |
+|ai t |2022| 13|Distress Signal                           |parsing of recursive list, custom compare                |
+|ai t |2022| 14|Regolith Reservoir                        |                                                         |
+|ai t |2022| 15|Beacon Exclusion Zone                     |rectangle difference                                     |
+|ai t |2022| 16|Proboscidea Volcanium                     |beam search                                              |
+|ai t |2022| 17|Pyroclastic Flow                          |Tetris simulation, cycle detection                       |
+|ai t |2022| 18|Boiling Boulders                          |flood fill                                               |
+|ai t |2022| 19|Not Enough Minerals                       |beam search                                              |
+|ai t |2022| 20|Grove Positioning System                  |circular linked list                                     |
+|ai t |2022| 21|Monkey Math                               |tree graph, math expression evaluation                   |
+|ai t |2022| 22|Monkey Map                                |walking simulation, cube geometry                        |
+|ai t |2022| 23|Unstable Diffusion                        |walking simulation                                       |
+|ai t |2022| 24|Blizzard Basin                            |BFS                                                      |
+|ai t |2022| 25|Full of Hot Air                           |balanced 5-ary numbers                                   |
 
 No external hint was used in this season.
 
@@ -374,9 +374,9 @@ Hint from `subreddit` was used for Day 14 part 2 (what shape to look for).
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
 |  +  |2026|  1|Dusty Shed                                |                                                         |
 |  +  |2026|  2|Fulminating Farmland                      |                                                         |
-|ai-s |2026|  3|Foggy Forest                              |                                                         |
-|ai-s |2026|  4|Perilous Pier                             |                                                         |
-|ai-s |2026|  5|Rhythmic Factory                          |                                                         |
+|ai s |2026|  3|Foggy Forest                              |                                                         |
+|ai s |2026|  4|Perilous Pier                             |                                                         |
+|ai s |2026|  5|Rhythmic Factory                          |                                                         |
 |  -  |2026|  6|Obscured Airfield                         |                                                         |
 |  -  |2026|  7|Lava Flows                                |                                                         |
 |  -  |2026|  8|Word Pass                                 |                                                         |

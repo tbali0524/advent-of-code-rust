@@ -2,7 +2,7 @@
 
 ![rust v1.101](https://shields.io/badge/rust-1.101-blue?logo=rust)
 ![build](https://img.shields.io/github/actions/workflow/status/tbali0524/advent-of-code-rust/qa.yml)
-![AoC stars](https://img.shields.io/badge/total%20AoC%20⭐-256-green)
+![AoC stars](https://img.shields.io/badge/total%20AoC%20⭐-532-green)
 ![license](https://img.shields.io/github/license/tbali0524/advent-of-code-rust)
 
 * [AoC website](https://adventofcode.com/)
@@ -16,12 +16,12 @@ This repo contains my AoC solutions in Rust and a simple CLI runner.
 
 * The first 9 seasons I originally solved (manually) in PHP.
     * Later I rewrote (manually) some of these solutions (~3.5 seasons) in Rust.
-    * Later I used AI to translate some of the remaining PHP solutions to Rust.
-    * Later I used AI to solve some of the remaining untranslated puzzles in Rust.
+    * Later I used AI to translate the remaining PHP solutions to Rust.
 * In seasons 2024 and 2025 I solved the puzzles first (manually) in Rust and later rewrote them manually in PHP.
 * In season 2026:
     * I solved some puzzles (16 stars) first manually in PHP.
-    * I also used AI to translate them to Rust or to solve them in Rust.
+    * I also used AI to translate some of them to Rust.
+    * I used AI to solve the remaining untranslated puzzles in Rust.
 * Solution reports are AI-generated based on the solution code (either manual, AI-solved or AI-translated).
 
 ## Common usage

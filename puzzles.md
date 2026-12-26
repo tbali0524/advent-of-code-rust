@@ -26,7 +26,7 @@
 - `+ h` : solved manually, using human hint
 - `+ t` : solved manually, by translating the (manual) PHP solution
 - `ai-s`: solved by AI agent autonomously
-- `ai-a`: solved with AI assistance
+- `ai-a`: solved with some AI assistance
 - `ai-t`: AI-translated the (manual) PHP solution
 
 ## Puzzles
@@ -260,30 +260,30 @@ No external hint was used in this season.
 |Done?|Year|Day| Title                                    | Topics                                                  |
 |:---:|----|--:|:-----------------------------------------|:--------------------------------------------------------|
 | + t |2022|  1|Calorie Counting                          |                                                         |
-|  -  |2022|  2|Rock Paper Scissors                       |                                                         |
-|  -  |2022|  2|Rucksack Reorganization                   |                                                         |
-|  -  |2022|  4|Camp Cleanup                              |                                                         |
-|  -  |2022|  5|Supply Stacks                             |                                                         |
-|  -  |2022|  6|Tuning Trouble                            |                                                         |
-|  -  |2022|  7|No Space Left On Device                   |                                                         |
-|  -  |2022|  8|Treetop Tree House                        |                                                         |
-|  -  |2022|  9|Rope Bridge                               |walk simulation                                          |
-|  -  |2022| 10|Cathode-Ray Tube                          |assembly simulation                                      |
-|  -  |2022| 11|Monkey in the Middle                      |game simulation                                          |
-|  -  |2022| 12|Hill Climbing Algorithm                   |BFS                                                      |
-|  -  |2022| 13|Distress Signal                           |parsing of recursive list, custom compare                |
-|  -  |2022| 14|Regolith Reservoir                        |                                                         |
-|  -  |2022| 15|Beacon Exclusion Zone                     |rectangle difference                                     |
-|  -  |2022| 16|Proboscidea Volcanium                     |beam search                                              |
-|  -  |2022| 17|Pyroclastic Flow                          |Tetris simulation, cycle detection                       |
-|  -  |2022| 18|Boiling Boulders                          |flood fill                                               |
-|  -  |2022| 19|Not Enough Minerals                       |beam search                                              |
-|  -  |2022| 20|Grove Positioning System                  |circular linked list                                     |
-|  -  |2022| 21|Monkey Math                               |tree graph, math expression evaluation                   |
-|  -  |2022| 22|Monkey Map                                |walking simulation, cube geometry                        |
-|  -  |2022| 23|Unstable Diffusion                        |walking simulation                                       |
-|  -  |2022| 24|Blizzard Basin                            |BFS                                                      |
-|  -  |2022| 25|Full of Hot Air                           |balanced 5-ary numbers                                   |
+|ai-t |2022|  2|Rock Paper Scissors                       |                                                         |
+|ai-t |2022|  3|Rucksack Reorganization                   |                                                         |
+|ai-t |2022|  4|Camp Cleanup                              |                                                         |
+|ai-t |2022|  5|Supply Stacks                             |                                                         |
+|ai-t |2022|  6|Tuning Trouble                            |                                                         |
+|ai-t |2022|  7|No Space Left On Device                   |                                                         |
+|ai-t |2022|  8|Treetop Tree House                        |                                                         |
+|ai-t |2022|  9|Rope Bridge                               |walk simulation                                          |
+|ai-t |2022| 10|Cathode-Ray Tube                          |assembly simulation                                      |
+|ai-t |2022| 11|Monkey in the Middle                      |game simulation                                          |
+|ai-t |2022| 12|Hill Climbing Algorithm                   |BFS                                                      |
+|ai-t |2022| 13|Distress Signal                           |parsing of recursive list, custom compare                |
+|ai-t |2022| 14|Regolith Reservoir                        |                                                         |
+|ai-t |2022| 15|Beacon Exclusion Zone                     |rectangle difference                                     |
+|ai-t |2022| 16|Proboscidea Volcanium                     |beam search                                              |
+|ai-t |2022| 17|Pyroclastic Flow                          |Tetris simulation, cycle detection                       |
+|ai-t |2022| 18|Boiling Boulders                          |flood fill                                               |
+|ai-t |2022| 19|Not Enough Minerals                       |beam search                                              |
+|ai-t |2022| 20|Grove Positioning System                  |circular linked list                                     |
+|ai-t |2022| 21|Monkey Math                               |tree graph, math expression evaluation                   |
+|ai-t |2022| 22|Monkey Map                                |walking simulation, cube geometry                        |
+|ai-t |2022| 23|Unstable Diffusion                        |walking simulation                                       |
+|ai-t |2022| 24|Blizzard Basin                            |BFS                                                      |
+|ai-t |2022| 25|Full of Hot Air                           |balanced 5-ary numbers                                   |
 
 No external hint was used in this season.
 

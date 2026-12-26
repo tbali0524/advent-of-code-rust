@@ -66,18 +66,18 @@ mod tests {
 
     #[test]
     fn invalid_must_not_be_empty() {
-        test_invalid_msg(&[&"L1", &"", &"R1"], solve, "input lines must not be empty");
+        test_invalid_msg(&["L1", "", "R1"], solve, "input lines must not be empty");
     }
 
     #[test]
     fn invalid_must_start_with_l_or_r() {
-        test_invalid_msg(&[&"L1", &"A2"], solve, "input lines must start with L or R");
+        test_invalid_msg(&["L1", "A2"], solve, "input lines must start with L or R");
     }
 
     #[test]
     fn invalid_must_continue_with_integer() {
         test_invalid_msg(
-            &[&"L1", &"RA"],
+            &["L1", "RA"],
             solve,
             "input lines must be integers after first char",
         );

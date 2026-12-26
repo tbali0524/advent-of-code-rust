@@ -82,6 +82,6 @@ mod tests {
 
     #[test]
     fn invalid_must_contain_only_digits() {
-        test_invalid_msg(&[&"1a"], solve, "input must contain only digits");
+        test_invalid_msg(&["1a"], solve, "input must contain only digits");
     }
 }

@@ -114,7 +114,7 @@ mod tests {
     #[test]
     fn invalid_must_contain_1_line() {
         test_invalid_msg(
-            &[&"obbvb", &"obbvb"],
+            &["obbvb", "obbvb"],
             solve,
             "input must contain only a single line",
         );
@@ -122,6 +122,6 @@ mod tests {
 
     #[test]
     fn invalid_must_contain_only_allowed_chars() {
-        test_invalid_msg(&[&"z"], solve, "input must contain only chars `roygbv`");
+        test_invalid_msg(&["z"], solve, "input must contain only chars `roygbv`");
     }
 }

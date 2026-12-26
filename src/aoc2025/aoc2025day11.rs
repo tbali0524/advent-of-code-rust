@@ -157,7 +157,7 @@ mod tests {
     #[test]
     fn invalid_from_must_end_with_colon() {
         test_invalid_msg(
-            &[&"from aaa you"],
+            &["from aaa you"],
             solve,
             "first word in input lines must end with `:`",
         );
@@ -166,7 +166,7 @@ mod tests {
     #[test]
     fn invalid_missing_out() {
         test_invalid_msg(
-            &[&"you: aaa"],
+            &["you: aaa"],
             solve,
             "input must contain rule with endpoint `out`",
         );

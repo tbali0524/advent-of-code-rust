@@ -199,23 +199,23 @@ mod tests {
 
     #[test]
     fn invalid_x_must_be_integer() {
-        test_invalid_msg(&[&"a,2"], solve, "x coordinate must be an integer");
+        test_invalid_msg(&["a,2"], solve, "x coordinate must be an integer");
     }
 
     #[test]
     fn invalid_y_must_be_integer() {
-        test_invalid_msg(&[&"1,a"], solve, "y coordinate must be an integer");
+        test_invalid_msg(&["1,a"], solve, "y coordinate must be an integer");
     }
 
     #[test]
     fn invalid_missing_y() {
-        test_invalid_msg(&[&"1"], solve, "missing y coordinate");
+        test_invalid_msg(&["1"], solve, "missing y coordinate");
     }
 
     #[test]
     fn invalid_must_be_3_coordinates() {
         test_invalid_msg(
-            &[&"1,2,3"],
+            &["1,2,3"],
             solve,
             "there must be 2 comma-separated coordinates per line",
         );
@@ -224,7 +224,7 @@ mod tests {
     #[test]
     fn invalid_lines_must_be_horizontal_or_vertical() {
         test_invalid_msg(
-            &[&"1,1", &"2,3"],
+            &["1,1", "2,3"],
             solve,
             "input lines most be horizontal or vertical",
         );

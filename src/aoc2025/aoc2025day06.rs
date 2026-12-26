@@ -118,13 +118,13 @@ mod tests {
 
     #[test]
     fn invalid_must_have_at_least_3_lines() {
-        test_invalid_msg(&[&"+ *"], solve, "input must have at least 3 lines");
+        test_invalid_msg(&["+ *"], solve, "input must have at least 3 lines");
     }
 
     #[test]
     fn invalid_last_line_must_contain_operator() {
         test_invalid_msg(
-            &[&"1 2", &"3 4", &"+ a"],
+            &["1 2", "3 4", "+ a"],
             solve,
             "last line must contain only +, * and space",
         );
@@ -133,7 +133,7 @@ mod tests {
     #[test]
     fn invalid_last_line_operators_must_be_space_separated() {
         test_invalid_msg(
-            &[&"1 2", &"3 4", &"+*"],
+            &["1 2", "3 4", "+*"],
             solve,
             "operators in last line must be space separated",
         );
@@ -142,7 +142,7 @@ mod tests {
     #[test]
     fn invalid_must_contain_integer() {
         test_invalid_msg(
-            &[&"1 a", &"3 4", &"+ *"],
+            &["1 a", "3 4", "+ *"],
             solve,
             "input lines except last line must contain only integers",
         );

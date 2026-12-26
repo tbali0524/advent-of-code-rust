@@ -92,7 +92,7 @@ mod tests {
     #[test]
     fn invalid_must_have_start_position() {
         test_invalid_msg(
-            &[&"...", &".^."],
+            &["...", ".^."],
             solve,
             "first input line must contain an `S`",
         );
@@ -101,7 +101,7 @@ mod tests {
     #[test]
     fn invalid_character() {
         test_invalid_msg(
-            &[&".S.", &".a."],
+            &[".S.", ".a."],
             solve,
             "input lines except first line must contain only `.` or `^`",
         );

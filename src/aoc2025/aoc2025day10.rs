@@ -244,7 +244,7 @@ mod tests {
     #[test]
     fn invalid_item_too_short() {
         test_invalid_msg(
-            &[&"[.#] () {1}"],
+            &["[.#] () {1}"],
             solve,
             "all items must be at least 3 chars long",
         );
@@ -253,7 +253,7 @@ mod tests {
     #[test]
     fn invalid_target_must_be_first() {
         test_invalid_msg(
-            &[&"(0,1) [.#] {1}"],
+            &["(0,1) [.#] {1}"],
             solve,
             "indicator light diagram must be the first item in line",
         );
@@ -262,7 +262,7 @@ mod tests {
     #[test]
     fn invalid_indicator_char() {
         test_invalid_msg(
-            &[&"[a] (0,1) {1}"],
+            &["[a] (0,1) {1}"],
             solve,
             "indicator light diagram must contain only `.` or `#`",
         );
@@ -271,7 +271,7 @@ mod tests {
     #[test]
     fn invalid_joltages_must_be_last() {
         test_invalid_msg(
-            &[&"[.#] {1} (0,1)"],
+            &["[.#] {1} (0,1)"],
             solve,
             "joltage list must be the last item in the line",
         );
@@ -280,7 +280,7 @@ mod tests {
     #[test]
     fn invalid_wiring_must_be_integers() {
         test_invalid_msg(
-            &[&"[.#] (0,a) {1}"],
+            &["[.#] (0,a) {1}"],
             solve,
             "wiring schematics must be comma-separated integers",
         );
@@ -289,7 +289,7 @@ mod tests {
     #[test]
     fn invalid_joltige_must_be_single() {
         test_invalid_msg(
-            &[&"[.#] (0,1) {1} {2}"],
+            &["[.#] (0,1) {1} {2}"],
             solve,
             "there must be only 1 joltage list per line, more found",
         );
@@ -298,7 +298,7 @@ mod tests {
     #[test]
     fn invalid_joltige_must_be_integers() {
         test_invalid_msg(
-            &[&"[.#] (0,1) {a}"],
+            &["[.#] (0,1) {a}"],
             solve,
             "joltages must be comma-separated integers",
         );
@@ -307,7 +307,7 @@ mod tests {
     #[test]
     fn invalid_item_start_char() {
         test_invalid_msg(
-            &[&"[.#] a0,1) {1}"],
+            &["[.#] a0,1) {1}"],
             solve,
             "all items in input must start with `[`, `(` or `{`",
         );
@@ -315,16 +315,16 @@ mod tests {
 
     #[test]
     fn invalid_missing_indicator() {
-        test_invalid_msg(&[&"(0,1) {1}"], solve, "missing indicator light diagram");
+        test_invalid_msg(&["(0,1) {1}"], solve, "missing indicator light diagram");
     }
 
     #[test]
     fn invalid_missing_wiring() {
-        test_invalid_msg(&[&"[.#] {1}"], solve, "missing wiring schematics");
+        test_invalid_msg(&["[.#] {1}"], solve, "missing wiring schematics");
     }
 
     #[test]
     fn invalid_missing_joltages() {
-        test_invalid_msg(&[&"[.#] (0,1)"], solve, "missing joltages list");
+        test_invalid_msg(&["[.#] (0,1)"], solve, "missing joltages list");
     }
 }

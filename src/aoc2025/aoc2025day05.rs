@@ -100,29 +100,21 @@ mod tests {
 
     #[test]
     fn invalid_from_must_be_integer() {
-        test_invalid_msg(
-            &[&"a-2", &"", &"1"],
-            solve,
-            "range `from` must be an integer",
-        );
+        test_invalid_msg(&["a-2", "", "1"], solve, "range `from` must be an integer");
     }
 
     #[test]
     fn invalid_to_must_be_integer() {
-        test_invalid_msg(&[&"1-a", &"", &"1"], solve, "range `to` must be an integer");
+        test_invalid_msg(&["1-a", "", "1"], solve, "range `to` must be an integer");
     }
 
     #[test]
     fn invalid_range_must_have_2_parts() {
-        test_invalid_msg(
-            &[&"1-2-3", &"", &"1"],
-            solve,
-            "range must have only two parts",
-        );
+        test_invalid_msg(&["1-2-3", "", "1"], solve, "range must have only two parts");
     }
 
     #[test]
     fn invalid_id_must_be_integer() {
-        test_invalid_msg(&[&"1-2", &"", &"a"], solve, "`id` must be an integer");
+        test_invalid_msg(&["1-2", "", "a"], solve, "`id` must be an integer");
     }
 }

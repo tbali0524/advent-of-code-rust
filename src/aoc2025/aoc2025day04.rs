@@ -104,7 +104,7 @@ mod tests {
     #[test]
     fn invalid_character() {
         test_invalid_msg(
-            &[&"@.", &".a"],
+            &["@.", ".a"],
             solve,
             "input must contain only @ or . characters",
         );
@@ -112,6 +112,6 @@ mod tests {
 
     #[test]
     fn invalid_must_all_rows_same_length() {
-        test_invalid_msg(&[&".@", &"."], solve, "all rows must be of same length");
+        test_invalid_msg(&[".@", "."], solve, "all rows must be of same length");
     }
 }

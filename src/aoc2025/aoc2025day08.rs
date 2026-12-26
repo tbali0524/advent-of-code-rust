@@ -134,33 +134,33 @@ mod tests {
 
     #[test]
     fn invalid_x_must_be_integer() {
-        test_invalid_msg(&[&"a,2,3"], solve, "x coordinate must be an integer");
+        test_invalid_msg(&["a,2,3"], solve, "x coordinate must be an integer");
     }
 
     #[test]
     fn invalid_y_must_be_integer() {
-        test_invalid_msg(&[&"1,a,3"], solve, "y coordinate must be an integer");
+        test_invalid_msg(&["1,a,3"], solve, "y coordinate must be an integer");
     }
 
     #[test]
     fn invalid_z_must_be_integer() {
-        test_invalid_msg(&[&"1,2,a"], solve, "z coordinate must be an integer");
+        test_invalid_msg(&["1,2,a"], solve, "z coordinate must be an integer");
     }
 
     #[test]
     fn invalid_missing_y() {
-        test_invalid_msg(&[&"1"], solve, "missing y coordinate");
+        test_invalid_msg(&["1"], solve, "missing y coordinate");
     }
 
     #[test]
     fn invalid_missing_z() {
-        test_invalid_msg(&[&"1,2"], solve, "missing z coordinate");
+        test_invalid_msg(&["1,2"], solve, "missing z coordinate");
     }
 
     #[test]
     fn invalid_must_be_3_coordinates() {
         test_invalid_msg(
-            &[&"1,2,3,4"],
+            &["1,2,3,4"],
             solve,
             "there must be 3 comma-separated coordinates per line",
         );

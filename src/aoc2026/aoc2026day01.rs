@@ -70,7 +70,7 @@ mod tests {
     #[test]
     fn invalid_must_contain_3_ids() {
         test_invalid_msg(
-            &[&"1", &"2"],
+            &["1", "2"],
             solve,
             "input lines must contain at least three different numbers",
         );
@@ -79,7 +79,7 @@ mod tests {
     #[test]
     fn invalid_must_contain_3_different_ids() {
         test_invalid_msg(
-            &[&"1", &"2", &"1"],
+            &["1", "2", "1"],
             solve,
             "input lines must contain at least three different numbers",
         );
@@ -88,7 +88,7 @@ mod tests {
     #[test]
     fn invalid_must_contain_integers() {
         test_invalid_msg(
-            &[&"1", &"2", &"a"],
+            &["1", "2", "a"],
             solve,
             "input must contain only non-negative integers",
         );

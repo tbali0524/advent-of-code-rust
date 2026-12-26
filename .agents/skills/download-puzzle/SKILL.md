@@ -48,7 +48,7 @@ Detailed steps below.
 
 - After downloading a puzzle statement part, append a single line (per part downloaded) to the log file `agent_log.md`:
     - template: `[{date-time}] Downloaded statement Part {N} for [Year {YYYY} Day {DD}](statements/{YYYY}/aoc{YYYY}day{DD}.statement.txt)`, where {N} is the part number.
-    - `{date-time}` format is `YYYY-MM-DD HH:MM`.
+    - `{date-time}` format is `YYYY-MM-DD HH:MM`, it is the current local time.
 
 ## Note
 

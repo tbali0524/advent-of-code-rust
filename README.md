@@ -16,11 +16,13 @@ This repo contains my AoC solutions in Rust and a simple CLI runner.
 
 * The first 9 seasons I originally solved (manually) in PHP.
     * Later I rewrote (manually) some of these solutions (~3.5 seasons) in Rust.
-    * I used AI to solve the remaining untranslated puzzles to Rust.
-* In seasons 2024 and 2025 I solved the puzzles first (manually) in Rust (and rewrote them manually in PHP later).
-* In season 2026 I solved some puzzles (16 stars) manually in PHP
-and after the season close I started to experiment with agentic coding in Rust.
-* Solution reports are AI-generated based on the slution code (either manual or AI-solved).
+    * Later I used AI to translate some of the remaining PHP solutions to Rust.
+    * Later I used AI to solve some of the remaining untranslated puzzles in Rust.
+* In seasons 2024 and 2025 I solved the puzzles first (manually) in Rust and rewrote them manually in PHP later.
+* In season 2026:
+    * I solved some puzzles (16 stars) first manually in PHP.
+    * I also used AI to translate them to Rust or to solve them in Rust
+* Solution reports are AI-generated based on the solution code (either manual, AI-solved or AI-translated).
 
 ## Common usage
 
@@ -88,7 +90,8 @@ See also the [justfile](./justfile) for possible usage.
 
 The repo contains generic [instructions](./AGENTS.md) and some specific skills for AI agents:
 
-* [solve-puzzle](.agents/skills/solve-puzzle/SKILL.md)
 * [download-puzzle](.agents/skills/download-puzzle/SKILL.md)
+* [solve-puzzle](.agents/skills/solve-puzzle/SKILL.md)
+* [translate-solution](.agents/skills/translate-solution/SKILL.md)
 
 There is a build script to generate symlinks for other locations such as `.claude/`

@@ -2,7 +2,7 @@
 
 ![rust v1.101](https://shields.io/badge/rust-1.101-blue?logo=rust)
 ![build](https://img.shields.io/github/actions/workflow/status/tbali0524/advent-of-code-rust/qa.yml)
-![AoC stars](https://img.shields.io/badge/total%20AoC%20⭐-532-green)
+![AoC stars](https://img.shields.io/badge/total%20AoC%20⭐-548-green)
 ![license](https://img.shields.io/github/license/tbali0524/advent-of-code-rust)
 
 * [AoC website](https://adventofcode.com/)
@@ -10,19 +10,23 @@
 * [Puzzle list](puzzles.md) with topics and my completion status (in Rust)
 * [Results and running times](results.md)
 * [This repo on GitHub](https://github.com/tbali0524/advent-of-code-rust)
-* [My AoC solutions in PHP](https://github.com/tbali0524/advent-of-code-solutions) (complete 10 + partial 2 seasons, 538⭐)
+* [My AoC solutions in PHP](https://github.com/tbali0524/advent-of-code-solutions) (complete 10 + partial 2 seasons, 538⭐, no AI usage)
 
-This repo contains my AoC solutions in Rust and a simple CLI runner.
+This repo contains AoC solutions in Rust (complete for all 12 seasons), and a simple CLI runner.
 
-* The first 9 seasons I originally solved (manually) in PHP.
-    * Later I rewrote (manually) some of these solutions (~3.5 seasons) in Rust.
-    * Later I used AI to translate the remaining PHP solutions to Rust.
-* In seasons 2024 and 2025 I solved the puzzles first (manually) in Rust and later rewrote them manually in PHP.
+* In the first 9 seasons:
+    * First I solved all puzzles manually in PHP.
+    * Later I rewrote manually some of these solutions (~3.5 seasons) in Rust.
+    * In late 20226 I used AI to translate the remaining PHP solutions (~5.5 seasons) to Rust.
+* In seasons 2024 and 2025:
+    * First I solved the puzzles manually in Rust.
+    * Later I rewrote them manually in PHP.
 * In season 2026:
-    * I solved some puzzles (16 stars) first manually in PHP.
-    * I also used AI to translate some of them to Rust.
-    * I used AI to solve the remaining untranslated puzzles in Rust.
+    * First I solved some puzzles (16 stars) manually in PHP.
+    * Later I used AI to translate some of them to Rust.
+    * Later I used AI to solve all remaining un-translated puzzles in Rust.
 * Solution reports are AI-generated based on the solution code (either manual, AI-solved or AI-translated).
+* Model used for AI-translations and AI-solutions: `DeepSeek v4.1 Flash 1214 (high)`. Total spending: below 1 USD.
 
 ## Common usage
 

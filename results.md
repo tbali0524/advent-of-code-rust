@@ -1,6 +1,6 @@
 # Results for all seasons
 
-Output of local run using Rust `1.101` with `cargo run --release` on `2026.12.26`.
+Output of local run using Rust `1.101` with `cargo run --release` on `2026.12.27`.
 
 ```txt
 Advent of Code - solutions in Rust, (c) 2027 by TBali
@@ -30,11 +30,11 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 2592
 [ OK ] Puzzle     part #2 : 2360
 
-=== AoC 2015 Day  4 ==== [time:  1293 ms] : The Ideal Stocking Stuffer
+=== AoC 2015 Day  4 ==== [time:  1512 ms] : The Ideal Stocking Stuffer
 [ OK ] Puzzle     part #1 : 254575
 [ OK ] Puzzle     part #2 : 1038736
 
-=== AoC 2015 Day  5 ==== [time:     7 ms] : Doesn't He Have Intern-Elves For This?
+=== AoC 2015 Day  5 ==== [time:    12 ms] : Doesn't He Have Intern-Elves For This?
 [ OK ] Example #1 part #1 : 2
        Example #1 part #2 : n/a
        Example #2 part #1 : n/a
@@ -42,7 +42,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 238
 [ OK ] Puzzle     part #2 : 69
 
-=== AoC 2015 Day  6 ==== [time:   107 ms] : Probably a Fire Hazard
+=== AoC 2015 Day  6 ==== [time:    93 ms] : Probably a Fire Hazard
 [ OK ] Example #1 part #1 : 1000000
 [ OK ] Example #1 part #2 : 2000000
 [ OK ] Example #2 part #1 : 1
@@ -50,7 +50,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 377891
 [ OK ] Puzzle     part #2 : 14110788
 
-=== AoC 2015 Day  7 ==== [time:     4 ms] : Some Assembly Required
+=== AoC 2015 Day  7 ==== [time:     1 ms] : Some Assembly Required
 [ OK ] Example #1 part #1 : 72
        Example #1 part #2 : n/a
 [ OK ] Puzzle     part #1 : 956
@@ -62,19 +62,19 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 1371
 [ OK ] Puzzle     part #2 : 2117
 
-=== AoC 2015 Day  9 ==== [time:    12 ms] : All in a Single Night
+=== AoC 2015 Day  9 ==== [time:    23 ms] : All in a Single Night
 [ OK ] Example #1 part #1 : 605
 [ OK ] Example #1 part #2 : 982
 [ OK ] Puzzle     part #1 : 207
 [ OK ] Puzzle     part #2 : 804
 
-=== AoC 2015 Day 10 ==== [time:   953 ms] : Elves Look, Elves Say
+=== AoC 2015 Day 10 ==== [time:  1274 ms] : Elves Look, Elves Say
 [ OK ] Example #1 part #1 : 6
        Example #1 part #2 : n/a
 [ OK ] Puzzle     part #1 : 360154
 [ OK ] Puzzle     part #2 : 5103798
 
-=== AoC 2015 Day 11 ==== [time:   157 ms] : Corporate Policy
+=== AoC 2015 Day 11 ==== [time:   163 ms] : Corporate Policy
 [ OK ] Example #1 part #1 : abcdffaa
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : ghjaabcc
@@ -90,7 +90,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 111754
 [ OK ] Puzzle     part #2 : 65402
 
-=== AoC 2015 Day 13 ==== [time:   324 ms] : Knights of the Dinner Table
+=== AoC 2015 Day 13 ==== [time:   374 ms] : Knights of the Dinner Table
 [ OK ] Example #1 part #1 : 330
        Example #1 part #2 : n/a
 [ OK ] Puzzle     part #1 : 709
@@ -102,33 +102,33 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 2696
 [ OK ] Puzzle     part #2 : 1084
 
-=== AoC 2015 Day 15 ==== [time:   168 ms] : Science for Hungry People
+=== AoC 2015 Day 15 ==== [time:   199 ms] : Science for Hungry People
 [ OK ] Example #1 part #1 : 62842880
 [ OK ] Example #1 part #2 : 57600000
 [ OK ] Puzzle     part #1 : 21367368
 [ OK ] Puzzle     part #2 : 1766400
 
-=== AoC 2015 Day 16 ==== [time:     0 ms] : Aunt Sue
+=== AoC 2015 Day 16 ==== [time:     1 ms] : Aunt Sue
 [ OK ] Puzzle     part #1 : 373
 [ OK ] Puzzle     part #2 : 260
 
-=== AoC 2015 Day 17 ==== [time:    23 ms] : No Such Thing as Too Much
+=== AoC 2015 Day 17 ==== [time:    30 ms] : No Such Thing as Too Much
 [ OK ] Example #1 part #1 : 4
 [ OK ] Example #1 part #2 : 3
 [ OK ] Puzzle     part #1 : 1304
 [ OK ] Puzzle     part #2 : 18
 
-=== AoC 2015 Day 18 ==== [time:    43 ms] : Like a GIF For Your Yard
+=== AoC 2015 Day 18 ==== [time:    39 ms] : Like a GIF For Your Yard
 [ OK ] Example #1 part #1 : 4
 [ OK ] Example #1 part #2 : 17
 [ OK ] Puzzle     part #1 : 814
 [ OK ] Puzzle     part #2 : 924
 
-=== AoC 2015 Day 19 ==== [time:     0 ms] : Medicine for Rudolph
+=== AoC 2015 Day 19 ==== [time:     1 ms] : Medicine for Rudolph
 [ OK ] Puzzle     part #1 : 535
 [ OK ] Puzzle     part #2 : 212
 
-=== AoC 2015 Day 20 ==== [time:   548 ms] : Infinite Elves and Infinite Houses
+=== AoC 2015 Day 20 ==== [time:   547 ms] : Infinite Elves and Infinite Houses
 [ OK ] Example #1 part #1 : 8
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : 6
@@ -140,7 +140,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 111
 [ OK ] Puzzle     part #2 : 188
 
-=== AoC 2015 Day 22 ==== [time:    36 ms] : izard Simulator 20XX
+=== AoC 2015 Day 22 ==== [time:    44 ms] : izard Simulator 20XX
 [ OK ] Puzzle     part #1 : 900
 [ OK ] Puzzle     part #2 : 1216
 
@@ -150,13 +150,13 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 170
 [ OK ] Puzzle     part #2 : 247
 
-=== AoC 2015 Day 24 ==== [time:    61 ms] : It Hangs in the Balance
+=== AoC 2015 Day 24 ==== [time:    79 ms] : It Hangs in the Balance
 [ OK ] Example #1 part #1 : 99
 [ OK ] Example #1 part #2 : 44
 [ OK ] Puzzle     part #1 : 10439961859
 [ OK ] Puzzle     part #2 : 72050269
 
-=== AoC 2015 Day 25 ==== [time:   114 ms] : Let It Snow
+=== AoC 2015 Day 25 ==== [time:   178 ms] : Let It Snow
 [ OK ] Example #1 part #1 : 31916031
 [ OK ] Example #2 part #1 : 27995004
 [ OK ] Puzzle     part #1 : 19980801
@@ -221,13 +221,13 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 181
 [ OK ] Puzzle     part #2 : 12567
 
-=== AoC 2016 Day 11 ==== [time:  3447 ms] : Radioisotope Thermoelectric Generators
+=== AoC 2016 Day 11 ==== [time:  4261 ms] : Radioisotope Thermoelectric Generators
 [ OK ] Example #1 part #1 : 9
        Example #1 part #2 : n/a
 [ OK ] Puzzle     part #1 : 31
 [ OK ] Puzzle     part #2 : 55
 
-=== AoC 2016 Day 12 ==== [time:    52 ms] : Leonardo's Monorail
+=== AoC 2016 Day 12 ==== [time:    67 ms] : Leonardo's Monorail
 [ OK ] Example #1 part #1 : 42
 [ OK ] Example #1 part #2 : 42
 [ OK ] Puzzle     part #1 : 318007
@@ -239,7 +239,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 92
 [ OK ] Puzzle     part #2 : 124
 
-=== AoC 2016 Day 14 ==== [time:  1527 ms] : One-Time Pad
+=== AoC 2016 Day 14 ==== [time:  5125 ms] : One-Time Pad
 [ OK ] Example #1 part #1 : 22728
 [ OK ] Example #1 part #2 : 22551
 [ OK ] Puzzle     part #1 : 25427
@@ -251,13 +251,13 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 317371
 [ OK ] Puzzle     part #2 : 2080951
 
-=== AoC 2016 Day 16 ==== [time:   121 ms] : Dragon Checksum
+=== AoC 2016 Day 16 ==== [time:   124 ms] : Dragon Checksum
 [ OK ] Example #1 part #1 : 01100
        Example #1 part #2 : n/a
 [ OK ] Puzzle     part #1 : 00100111000101111
 [ OK ] Puzzle     part #2 : 11101110011100110
 
-=== AoC 2016 Day 17 ==== [time:   232 ms] : Two Steps Forward
+=== AoC 2016 Day 17 ==== [time:   234 ms] : Two Steps Forward
 [ OK ] Example #1 part #1 : DDRRRD
 [ OK ] Example #1 part #2 : 370
 [ OK ] Example #2 part #1 : DRURDRUDDLLDLUURRDULRLDUUDDDRR
@@ -265,7 +265,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : DUDRLRRDDR
 [ OK ] Puzzle     part #2 : 788
 
-=== AoC 2016 Day 18 ==== [time:    51 ms] : Like a Rogue
+=== AoC 2016 Day 18 ==== [time:    65 ms] : Like a Rogue
 [ OK ] Example #1 part #1 : 6
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : 38
@@ -273,7 +273,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 1913
 [ OK ] Puzzle     part #2 : 19993564
 
-=== AoC 2016 Day 19 ==== [time:    15 ms] : An Elephant Named Joseph
+=== AoC 2016 Day 19 ==== [time:    31 ms] : An Elephant Named Joseph
 [ OK ] Example #1 part #1 : 3
 [ OK ] Example #1 part #2 : 2
 [ OK ] Puzzle     part #1 : 1841611
@@ -285,7 +285,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 19449262
 [ OK ] Puzzle     part #2 : 119
 
-=== AoC 2016 Day 21 ==== [time:     1 ms] : Scrambled Letters and Hash
+=== AoC 2016 Day 21 ==== [time:     0 ms] : Scrambled Letters and Hash
 [ OK ] Example #1 part #1 : decab
        Example #1 part #2 : n/a
 [ OK ] Puzzle     part #1 : bfheacgd
@@ -297,23 +297,23 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 1034
 [ OK ] Puzzle     part #2 : 261
 
-=== AoC 2016 Day 23 ==== [time:    15 ms] : Safe Cracking
+=== AoC 2016 Day 23 ==== [time:    21 ms] : Safe Cracking
 [ OK ] Example #1 part #1 : 3
        Example #1 part #2 : n/a
 [ OK ] Puzzle     part #1 : 13685
 [ OK ] Puzzle     part #2 : 479010245
 
-=== AoC 2016 Day 24 ==== [time:   144 ms] : Air Duct Spelunking
+=== AoC 2016 Day 24 ==== [time:   172 ms] : Air Duct Spelunking
 [ OK ] Example #1 part #1 : 14
 [ OK ] Example #1 part #2 : 20
 [ OK ] Puzzle     part #1 : 502
 [ OK ] Puzzle     part #2 : 724
 
-=== AoC 2016 Day 25 ==== [time:   487 ms] : Clock Signal
+=== AoC 2016 Day 25 ==== [time:   613 ms] : Clock Signal
 [ OK ] Puzzle     part #1 : 192
 
 ======= 2017 ===================================================
-=== AoC 2017 Day  1 ==== [time:     0 ms] : Inverse Captcha
+=== AoC 2017 Day  1 ==== [time:     1 ms] : Inverse Captcha
 [ OK ] Example #1 part #1 : 9
        Example #1 part #2 : n/a
        Example #2 part #1 : n/a
@@ -337,7 +337,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 475
 [ OK ] Puzzle     part #2 : 279138
 
-=== AoC 2017 Day  4 ==== [time:     1 ms] : High-Entropy Passphrases
+=== AoC 2017 Day  4 ==== [time:     2 ms] : High-Entropy Passphrases
 [ OK ] Example #1 part #1 : 2
        Example #1 part #2 : n/a
        Example #2 part #1 : n/a
@@ -345,19 +345,19 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 386
 [ OK ] Puzzle     part #2 : 208
 
-=== AoC 2017 Day  5 ==== [time:    58 ms] : A Maze of Twisty Trampolines, All Alike
+=== AoC 2017 Day  5 ==== [time:    48 ms] : A Maze of Twisty Trampolines, All Alike
 [ OK ] Example #1 part #1 : 5
 [ OK ] Example #1 part #2 : 10
 [ OK ] Puzzle     part #1 : 396086
 [ OK ] Puzzle     part #2 : 28675390
 
-=== AoC 2017 Day  6 ==== [time:     2 ms] : Memory Reallocation
+=== AoC 2017 Day  6 ==== [time:     3 ms] : Memory Reallocation
 [ OK ] Example #1 part #1 : 5
 [ OK ] Example #1 part #2 : 4
 [ OK ] Puzzle     part #1 : 7864
 [ OK ] Puzzle     part #2 : 1695
 
-=== AoC 2017 Day  7 ==== [time:     1 ms] : Recursive Circus
+=== AoC 2017 Day  7 ==== [time:     2 ms] : Recursive Circus
 [ OK ] Example #1 part #1 : tknk
 [ OK ] Example #1 part #2 : 60
 [ OK ] Puzzle     part #1 : gynfwly
@@ -399,31 +399,31 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 288
 [ OK ] Puzzle     part #2 : 211
 
-=== AoC 2017 Day 13 ==== [time:   179 ms] : Packet Scanners
+=== AoC 2017 Day 13 ==== [time:    52 ms] : Packet Scanners
 [ OK ] Example #1 part #1 : 24
 [ OK ] Example #1 part #2 : 10
 [ OK ] Puzzle     part #1 : 1728
 [ OK ] Puzzle     part #2 : 3946838
 
-=== AoC 2017 Day 14 ==== [time:    14 ms] : Disk Defragmentation
+=== AoC 2017 Day 14 ==== [time:    15 ms] : Disk Defragmentation
 [ OK ] Example #1 part #1 : 8108
 [ OK ] Example #1 part #2 : 1242
 [ OK ] Puzzle     part #1 : 8204
 [ OK ] Puzzle     part #2 : 1089
 
-=== AoC 2017 Day 15 ==== [time:  1073 ms] : Dueling Generators
+=== AoC 2017 Day 15 ==== [time:   869 ms] : Dueling Generators
 [ OK ] Example #1 part #1 : 588
 [ OK ] Example #1 part #2 : 309
 [ OK ] Puzzle     part #1 : 650
 [ OK ] Puzzle     part #2 : 336
 
-=== AoC 2017 Day 16 ==== [time:    16 ms] : Permutation Promenade
+=== AoC 2017 Day 16 ==== [time:    12 ms] : Permutation Promenade
 [ OK ] Example #1 part #1 : baedc
        Example #1 part #2 : n/a
 [ OK ] Puzzle     part #1 : eojfmbpkldghncia
 [ OK ] Puzzle     part #2 : iecopnahgdflmkjb
 
-=== AoC 2017 Day 17 ==== [time:   217 ms] : Spinlock
+=== AoC 2017 Day 17 ==== [time:   269 ms] : Spinlock
 [ OK ] Example #1 part #1 : 638
        Example #1 part #2 : n/a
 [ OK ] Puzzle     part #1 : 1642
@@ -443,7 +443,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : LXWCKGRAOY
 [ OK ] Puzzle     part #2 : 17302
 
-=== AoC 2017 Day 20 ==== [time:   726 ms] : Particle Swarm
+=== AoC 2017 Day 20 ==== [time:   708 ms] : Particle Swarm
 [ OK ] Example #1 part #1 : p0
 [ OK ] Example #1 part #2 : 2
 [ OK ] Example #2 part #1 : p2
@@ -451,40 +451,40 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : p243
 [ OK ] Puzzle     part #2 : 648
 
-=== AoC 2017 Day 21 ==== [time:   100 ms] : Fractal Art
+=== AoC 2017 Day 21 ==== [time:    88 ms] : Fractal Art
 [ OK ] Example #1 part #1 : 12
 [ OK ] Example #1 part #2 : 12
 [ OK ] Puzzle     part #1 : 125
 [ OK ] Puzzle     part #2 : 1782917
 
-=== AoC 2017 Day 22 ==== [time:  1506 ms] : Sporifica Virus
+=== AoC 2017 Day 22 ==== [time:  1415 ms] : Sporifica Virus
 [ OK ] Example #1 part #1 : 5587
 [ OK ] Example #1 part #2 : 2511944
 [ OK ] Puzzle     part #1 : 5538
 [ OK ] Puzzle     part #2 : 2511090
 
-=== AoC 2017 Day 23 ==== [time:     2 ms] : Coprocessor Conflagration
+=== AoC 2017 Day 23 ==== [time:     3 ms] : Coprocessor Conflagration
 [ OK ] Puzzle     part #1 : 8281
 [ OK ] Puzzle     part #2 : 911
 
-=== AoC 2017 Day 24 ==== [time:    45 ms] : Electromagnetic Moat
+=== AoC 2017 Day 24 ==== [time:    61 ms] : Electromagnetic Moat
 [ OK ] Example #1 part #1 : 31
 [ OK ] Example #1 part #2 : 19
 [ OK ] Puzzle     part #1 : 1656
 [ OK ] Puzzle     part #2 : 1642
 
-=== AoC 2017 Day 25 ==== [time:  1267 ms] : The Halting Problem
+=== AoC 2017 Day 25 ==== [time:  1207 ms] : The Halting Problem
 [ OK ] Example #1 part #1 : 3
 [ OK ] Puzzle     part #1 : 2832
 
 ======= 2018 ===================================================
-=== AoC 2018 Day  1 ==== [time:    12 ms] : Chronal Calibration
+=== AoC 2018 Day  1 ==== [time:    17 ms] : Chronal Calibration
 [ OK ] Example #1 part #1 : 3
 [ OK ] Example #1 part #2 : 2
 [ OK ] Puzzle     part #1 : 590
 [ OK ] Puzzle     part #2 : 83445
 
-=== AoC 2018 Day  2 ==== [time:    16 ms] : Inventory Management System
+=== AoC 2018 Day  2 ==== [time:     9 ms] : Inventory Management System
 [ OK ] Example #1 part #1 : 12
        Example #1 part #2 : n/a
        Example #2 part #1 : n/a
@@ -492,25 +492,25 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 7470
 [ OK ] Puzzle     part #2 : kqzxdenujwcstybmgvyiofrrd
 
-=== AoC 2018 Day  3 ==== [time:   100 ms] : No Matter How You Slice It
+=== AoC 2018 Day  3 ==== [time:    87 ms] : No Matter How You Slice It
 [ OK ] Example #1 part #1 : 4
 [ OK ] Example #1 part #2 : 3
 [ OK ] Puzzle     part #1 : 118322
 [ OK ] Puzzle     part #2 : 1178
 
-=== AoC 2018 Day  4 ==== [time:     1 ms] : Repose Record
+=== AoC 2018 Day  4 ==== [time:     0 ms] : Repose Record
 [ OK ] Example #1 part #1 : 240
 [ OK ] Example #1 part #2 : 4455
 [ OK ] Puzzle     part #1 : 19830
 [ OK ] Puzzle     part #2 : 43695
 
-=== AoC 2018 Day  5 ==== [time:     9 ms] : Alchemical Reduction
+=== AoC 2018 Day  5 ==== [time:    10 ms] : Alchemical Reduction
 [ OK ] Example #1 part #1 : 10
 [ OK ] Example #1 part #2 : 4
 [ OK ] Puzzle     part #1 : 10638
 [ OK ] Puzzle     part #2 : 4944
 
-=== AoC 2018 Day  6 ==== [time:    10 ms] : Chronal Coordinates
+=== AoC 2018 Day  6 ==== [time:    11 ms] : Chronal Coordinates
 [ OK ] Example #1 part #1 : 17
 [ OK ] Example #1 part #2 : 16
 [ OK ] Puzzle     part #1 : 3006
@@ -528,7 +528,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 47244
 [ OK ] Puzzle     part #2 : 17267
 
-=== AoC 2018 Day  9 ==== [time:    42 ms] : Marble Mania
+=== AoC 2018 Day  9 ==== [time:    43 ms] : Marble Mania
 [ OK ] Example #1 part #1 : 32
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : 8317
@@ -544,13 +544,13 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 429943
 [ OK ] Puzzle     part #2 : 3615691746
 
-=== AoC 2018 Day 10 ==== [time:    10 ms] : The Stars Align
+=== AoC 2018 Day 10 ==== [time:     6 ms] : The Stars Align
 [ OK ] Example #1 part #1 : HI
 [ OK ] Example #1 part #2 : 3
 [ OK ] Puzzle     part #1 : BLGNHPJC
 [ OK ] Puzzle     part #2 : 10476
 
-=== AoC 2018 Day 11 ==== [time:   100 ms] : Chronal Charge
+=== AoC 2018 Day 11 ==== [time:   120 ms] : Chronal Charge
 [ OK ] Example #1 part #1 : 33,45
 [ OK ] Example #1 part #2 : 90,269,16
 [ OK ] Example #2 part #1 : 21,61
@@ -572,7 +572,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 111,13
 [ OK ] Puzzle     part #2 : 16,73
 
-=== AoC 2018 Day 14 ==== [time:   304 ms] : Chocolate Charts
+=== AoC 2018 Day 14 ==== [time:   351 ms] : Chocolate Charts
 [ OK ] Example #1 part #1 : 5158916779
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : 0124515891
@@ -592,7 +592,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 1191216109
 [ OK ] Puzzle     part #2 : 20268576
 
-=== AoC 2018 Day 15 ==== [time:    65 ms] : Beverage Bandits
+=== AoC 2018 Day 15 ==== [time:    92 ms] : Beverage Bandits
 [ OK ] Example #1 part #1 : 27730
 [ OK ] Example #1 part #2 : 4988
 [ OK ] Example #2 part #1 : 36334
@@ -620,7 +620,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 33052
 [ OK ] Puzzle     part #2 : 27068
 
-=== AoC 2018 Day 18 ==== [time:    46 ms] : Settlers of The North Pole
+=== AoC 2018 Day 18 ==== [time:    49 ms] : Settlers of The North Pole
 [ OK ] Example #1 part #1 : 1147
        Example #1 part #2 : n/a
 [ OK ] Puzzle     part #1 : 536370
@@ -646,17 +646,17 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 3991
 [ OK ] Puzzle     part #2 : 8394
 
-=== AoC 2018 Day 21 ==== [time:     1 ms] : Chronal Conversion
+=== AoC 2018 Day 21 ==== [time:     0 ms] : Chronal Conversion
 [ OK ] Puzzle     part #1 : 3941014
 [ OK ] Puzzle     part #2 : 13775890
 
-=== AoC 2018 Day 22 ==== [time:   110 ms] : Mode Maze
+=== AoC 2018 Day 22 ==== [time:    96 ms] : Mode Maze
 [ OK ] Example #1 part #1 : 114
 [ OK ] Example #1 part #2 : 45
 [ OK ] Puzzle     part #1 : 7299
 [ OK ] Puzzle     part #2 : 1008
 
-=== AoC 2018 Day 23 ==== [time:     4 ms] : Experimental Emergency Teleportation
+=== AoC 2018 Day 23 ==== [time:     2 ms] : Experimental Emergency Teleportation
 [ OK ] Example #1 part #1 : 7
        Example #1 part #2 : n/a
        Example #2 part #1 : n/a
@@ -664,13 +664,13 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 599
 [ OK ] Puzzle     part #2 : 94481130
 
-=== AoC 2018 Day 24 ==== [time:   165 ms] : Immune System Simulator 20XX
+=== AoC 2018 Day 24 ==== [time:   188 ms] : Immune System Simulator 20XX
 [ OK ] Example #1 part #1 : 5216
 [ OK ] Example #1 part #2 : 51
 [ OK ] Puzzle     part #1 : 22859
 [ OK ] Puzzle     part #2 : 2834
 
-=== AoC 2018 Day 25 ==== [time:    11 ms] : Four-Dimensional Adventure
+=== AoC 2018 Day 25 ==== [time:     6 ms] : Four-Dimensional Adventure
 [ OK ] Example #1 part #1 : 2
 [ OK ] Example #2 part #1 : 4
 [ OK ] Example #3 part #1 : 3
@@ -684,7 +684,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 3287620
 [ OK ] Puzzle     part #2 : 4928567
 
-=== AoC 2019 Day  2 ==== [time:     2 ms] : 1202 Program Alarm
+=== AoC 2019 Day  2 ==== [time:     1 ms] : 1202 Program Alarm
 [ OK ] Example #1 part #1 : 3500
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : 30
@@ -692,7 +692,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 3085697
 [ OK ] Puzzle     part #2 : 9425
 
-=== AoC 2019 Day  3 ==== [time:    58 ms] : Crossed Wires
+=== AoC 2019 Day  3 ==== [time:    60 ms] : Crossed Wires
 [ OK ] Example #1 part #1 : 6
 [ OK ] Example #1 part #2 : 30
 [ OK ] Example #2 part #1 : 159
@@ -702,7 +702,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 245
 [ OK ] Puzzle     part #2 : 48262
 
-=== AoC 2019 Day  4 ==== [time:    33 ms] : Secure Container
+=== AoC 2019 Day  4 ==== [time:    34 ms] : Secure Container
 [ OK ] Example #1 part #1 : 1
 [ OK ] Example #1 part #2 : 1
 [ OK ] Puzzle     part #1 : 1864
@@ -720,7 +720,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 247089
 [ OK ] Puzzle     part #2 : 442
 
-=== AoC 2019 Day  7 ==== [time:     5 ms] : Amplification Circuit
+=== AoC 2019 Day  7 ==== [time:     7 ms] : Amplification Circuit
 [ OK ] Example #1 part #1 : 43210
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : 54312
@@ -764,7 +764,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 2418
 [ OK ] Puzzle     part #2 : GREJALPR
 
-=== AoC 2019 Day 12 ==== [time:     9 ms] : The N-Body Problem
+=== AoC 2019 Day 12 ==== [time:    10 ms] : The N-Body Problem
 [ OK ] Example #1 part #1 : 179
 [ OK ] Example #1 part #2 : 2772
 [ OK ] Example #2 part #1 : 1940
@@ -772,7 +772,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 7988
 [ OK ] Puzzle     part #2 : 337721412394184
 
-=== AoC 2019 Day 13 ==== [time:    13 ms] : Care Package
+=== AoC 2019 Day 13 ==== [time:    12 ms] : Care Package
 [ OK ] Puzzle     part #1 : 173
 [ OK ] Puzzle     part #2 : 8942
 
@@ -790,11 +790,11 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 346961
 [ OK ] Puzzle     part #2 : 4065790
 
-=== AoC 2019 Day 15 ==== [time:     7 ms] : Oxygen System
+=== AoC 2019 Day 15 ==== [time:     6 ms] : Oxygen System
 [ OK ] Puzzle     part #1 : 224
 [ OK ] Puzzle     part #2 : 284
 
-=== AoC 2019 Day 16 ==== [time:   157 ms] : Flawed Frequency Transmission
+=== AoC 2019 Day 16 ==== [time:   142 ms] : Flawed Frequency Transmission
 [ OK ] Example #1 part #1 : 24176176
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : 73745418
@@ -808,7 +808,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 5724
 [ OK ] Puzzle     part #2 : 732985
 
-=== AoC 2019 Day 18 ==== [time:   511 ms] : Many-Worlds Interpretation
+=== AoC 2019 Day 18 ==== [time:   521 ms] : Many-Worlds Interpretation
 [ OK ] Example #1 part #1 : 8
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : 86
@@ -828,11 +828,11 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 5858
 [ OK ] Puzzle     part #2 : 2144
 
-=== AoC 2019 Day 19 ==== [time:   822 ms] : Tractor Beam
+=== AoC 2019 Day 19 ==== [time:   922 ms] : Tractor Beam
 [ OK ] Puzzle     part #1 : 211
 [ OK ] Puzzle     part #2 : 8071006
 
-=== AoC 2019 Day 20 ==== [time:    99 ms] : Donut Maze
+=== AoC 2019 Day 20 ==== [time:   110 ms] : Donut Maze
 [ OK ] Example #1 part #1 : 23
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : 58
@@ -842,11 +842,11 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 454
 [ OK ] Puzzle     part #2 : 5744
 
-=== AoC 2019 Day 21 ==== [time:     9 ms] : Springdroid Adventure
+=== AoC 2019 Day 21 ==== [time:    13 ms] : Springdroid Adventure
 [ OK ] Puzzle     part #1 : 19354818
 [ OK ] Puzzle     part #2 : 1143787220
 
-=== AoC 2019 Day 22 ==== [time:     2 ms] : Slam Shuffle
+=== AoC 2019 Day 22 ==== [time:     3 ms] : Slam Shuffle
 [ OK ] Example #1 part #1 : 369258147
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : 3074185296
@@ -858,17 +858,17 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 8502
 [ OK ] Puzzle     part #2 : 41685581334351
 
-=== AoC 2019 Day 23 ==== [time:     4 ms] : Category Six
+=== AoC 2019 Day 23 ==== [time:     6 ms] : Category Six
 [ OK ] Puzzle     part #1 : 24922
 [ OK ] Puzzle     part #2 : 19478
 
-=== AoC 2019 Day 24 ==== [time:   180 ms] : Planet of Discord
+=== AoC 2019 Day 24 ==== [time:   190 ms] : Planet of Discord
 [ OK ] Example #1 part #1 : 2129920
 [ OK ] Example #1 part #2 : 99
 [ OK ] Puzzle     part #1 : 24662545
 [ OK ] Puzzle     part #2 : 2063
 
-=== AoC 2019 Day 25 ==== [time:    85 ms] : Cryostasis
+=== AoC 2019 Day 25 ==== [time:    84 ms] : Cryostasis
 [ OK ] Puzzle     part #1 : 537002052
 
 ======= 2020 ===================================================
@@ -906,7 +906,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 894
 [ OK ] Puzzle     part #2 : 579
 
-=== AoC 2020 Day  6 ==== [time:     0 ms] : Custom Customs
+=== AoC 2020 Day  6 ==== [time:     1 ms] : Custom Customs
 [ OK ] Example #1 part #1 : 11
 [ OK ] Example #1 part #2 : 6
 [ OK ] Puzzle     part #1 : 6291
@@ -924,7 +924,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 1749
 [ OK ] Puzzle     part #2 : 515
 
-=== AoC 2020 Day  9 ==== [time:     0 ms] : Encoding Error
+=== AoC 2020 Day  9 ==== [time:     1 ms] : Encoding Error
 [ OK ] Example #1 part #1 : 127
 [ OK ] Example #1 part #2 : 62
 [ OK ] Puzzle     part #1 : 466456641
@@ -938,7 +938,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 2112
 [ OK ] Puzzle     part #2 : 3022415986688
 
-=== AoC 2020 Day 11 ==== [time:    41 ms] : Seating System
+=== AoC 2020 Day 11 ==== [time:    42 ms] : Seating System
 [ OK ] Example #1 part #1 : 37
 [ OK ] Example #1 part #2 : 26
 [ OK ] Puzzle     part #1 : 2263
@@ -956,7 +956,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 261
 [ OK ] Puzzle     part #2 : 807435693182510
 
-=== AoC 2020 Day 14 ==== [time:     8 ms] : Docking Data
+=== AoC 2020 Day 14 ==== [time:    10 ms] : Docking Data
 [ OK ] Example #1 part #1 : 165
        Example #1 part #2 : n/a
        Example #2 part #1 : n/a
@@ -964,7 +964,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 7817357407588
 [ OK ] Puzzle     part #2 : 4335927555692
 
-=== AoC 2020 Day 15 ==== [time:  3430 ms] : Rambunctious Recitation
+=== AoC 2020 Day 15 ==== [time:  3466 ms] : Rambunctious Recitation
 [ OK ] Example #1 part #1 : 436
 [ OK ] Example #1 part #2 : 175594
 [ OK ] Example #2 part #1 : 1
@@ -972,7 +972,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 662
 [ OK ] Puzzle     part #2 : 37312
 
-=== AoC 2020 Day 16 ==== [time:     0 ms] : Ticket Translation
+=== AoC 2020 Day 16 ==== [time:     3 ms] : Ticket Translation
 [ OK ] Example #1 part #1 : 71
        Example #1 part #2 : n/a
        Example #2 part #1 : n/a
@@ -980,13 +980,13 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 27870
 [ OK ] Puzzle     part #2 : 3173135507987
 
-=== AoC 2020 Day 17 ==== [time:   301 ms] : Conway Cubes
+=== AoC 2020 Day 17 ==== [time:   291 ms] : Conway Cubes
 [ OK ] Example #1 part #1 : 112
 [ OK ] Example #1 part #2 : 848
 [ OK ] Puzzle     part #1 : 388
 [ OK ] Puzzle     part #2 : 2280
 
-=== AoC 2020 Day 18 ==== [time:     0 ms] : Operation Order
+=== AoC 2020 Day 18 ==== [time:     1 ms] : Operation Order
 [ OK ] Example #1 part #1 : 71
 [ OK ] Example #1 part #2 : 231
 [ OK ] Example #2 part #1 : 13632
@@ -994,7 +994,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 12956356593940
 [ OK ] Puzzle     part #2 : 94240043727614
 
-=== AoC 2020 Day 19 ==== [time:  3005 ms] : Monster Message
+=== AoC 2020 Day 19 ==== [time:  3761 ms] : Monster Message
 [ OK ] Example #1 part #1 : 2
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : 3
@@ -1014,7 +1014,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 2380
 [ OK ] Puzzle     part #2 : ktpbgdn,pnpfjb,ndfb,rdhljms,xzfj,bfgcms,fkcmf,hdqkqhh
 
-=== AoC 2020 Day 22 ==== [time:   665 ms] : Crab Combat
+=== AoC 2020 Day 22 ==== [time:   641 ms] : Crab Combat
 [ OK ] Example #1 part #1 : 306
 [ OK ] Example #1 part #2 : 291
 [ OK ] Example #2 part #1 : 105
@@ -1022,19 +1022,19 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 34566
 [ OK ] Puzzle     part #2 : 31854
 
-=== AoC 2020 Day 23 ==== [time:  1563 ms] : Crab Cups
+=== AoC 2020 Day 23 ==== [time:  1588 ms] : Crab Cups
 [ OK ] Example #1 part #1 : 67384529
 [ OK ] Example #1 part #2 : 149245887792
 [ OK ] Puzzle     part #1 : 47382659
 [ OK ] Puzzle     part #2 : 42271866720
 
-=== AoC 2020 Day 24 ==== [time:   251 ms] : Lobby Layout
+=== AoC 2020 Day 24 ==== [time:   241 ms] : Lobby Layout
 [ OK ] Example #1 part #1 : 10
 [ OK ] Example #1 part #2 : 2208
 [ OK ] Puzzle     part #1 : 391
 [ OK ] Puzzle     part #2 : 3876
 
-=== AoC 2020 Day 25 ==== [time:     3 ms] : Combo Breaker
+=== AoC 2020 Day 25 ==== [time:     2 ms] : Combo Breaker
 [ OK ] Example #1 part #1 : 14897079
 [ OK ] Puzzle     part #1 : 11707042
 
@@ -1063,7 +1063,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 6592
 [ OK ] Puzzle     part #2 : 31755
 
-=== AoC 2021 Day  5 ==== [time:    40 ms] : Hydrothermal Venture
+=== AoC 2021 Day  5 ==== [time:    43 ms] : Hydrothermal Venture
 [ OK ] Example #1 part #1 : 5
 [ OK ] Example #1 part #2 : 12
 [ OK ] Puzzle     part #1 : 6841
@@ -1081,7 +1081,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 335330
 [ OK ] Puzzle     part #2 : 92439766
 
-=== AoC 2021 Day  8 ==== [time:     3 ms] : Seven Segment Search
+=== AoC 2021 Day  8 ==== [time:     2 ms] : Seven Segment Search
        Example #1 part #1 : n/a
 [ OK ] Example #1 part #2 : 5353
 [ OK ] Example #2 part #1 : 26
@@ -1089,7 +1089,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 383
 [ OK ] Puzzle     part #2 : 998900
 
-=== AoC 2021 Day  9 ==== [time:     3 ms] : Smoke Basin
+=== AoC 2021 Day  9 ==== [time:     7 ms] : Smoke Basin
 [ OK ] Example #1 part #1 : 15
 [ OK ] Example #1 part #2 : 1134
 [ OK ] Puzzle     part #1 : 486
@@ -1129,7 +1129,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 2988
 [ OK ] Puzzle     part #2 : 3572761917024
 
-=== AoC 2021 Day 15 ==== [time:    38 ms] : Chiton
+=== AoC 2021 Day 15 ==== [time:    48 ms] : Chiton
 [ OK ] Example #1 part #1 : 40
 [ OK ] Example #1 part #2 : 315
 [ OK ] Puzzle     part #1 : 613
@@ -1171,31 +1171,31 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 15400
 [ OK ] Puzzle     part #2 : 5844
 
-=== AoC 2021 Day 18 ==== [time:    98 ms] : Snailfish
+=== AoC 2021 Day 18 ==== [time:   111 ms] : Snailfish
 [ OK ] Example #1 part #1 : 4140
 [ OK ] Example #1 part #2 : 3993
 [ OK ] Puzzle     part #1 : 4008
 [ OK ] Puzzle     part #2 : 4667
 
-=== AoC 2021 Day 19 ==== [time:   315 ms] : Beacon Scanner
+=== AoC 2021 Day 19 ==== [time:   349 ms] : Beacon Scanner
 [ OK ] Example #1 part #1 : 79
 [ OK ] Example #1 part #2 : 3621
 [ OK ] Puzzle     part #1 : 308
 [ OK ] Puzzle     part #2 : 12124
 
-=== AoC 2021 Day 20 ==== [time:   467 ms] : Trench Map
+=== AoC 2021 Day 20 ==== [time:   592 ms] : Trench Map
 [ OK ] Example #1 part #1 : 35
 [ OK ] Example #1 part #2 : 3351
 [ OK ] Puzzle     part #1 : 5268
 [ OK ] Puzzle     part #2 : 16875
 
-=== AoC 2021 Day 21 ==== [time:   268 ms] : Dirac Dice
+=== AoC 2021 Day 21 ==== [time:   336 ms] : Dirac Dice
 [ OK ] Example #1 part #1 : 739785
 [ OK ] Example #1 part #2 : 444356092776315
 [ OK ] Puzzle     part #1 : 713328
 [ OK ] Puzzle     part #2 : 92399285032143
 
-=== AoC 2021 Day 22 ==== [time:  1166 ms] : Reactor Reboot
+=== AoC 2021 Day 22 ==== [time:  1317 ms] : Reactor Reboot
 [ OK ] Example #1 part #1 : 39
 [ OK ] Example #1 part #2 : 39
 [ OK ] Example #2 part #1 : 590784
@@ -1205,17 +1205,17 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 644257
 [ OK ] Puzzle     part #2 : 1235484513229032
 
-=== AoC 2021 Day 23 ==== [time:  1117 ms] : Amphipod
+=== AoC 2021 Day 23 ==== [time:  1278 ms] : Amphipod
 [ OK ] Example #1 part #1 : 12521
 [ OK ] Example #1 part #2 : 44169
 [ OK ] Puzzle     part #1 : 10411
 [ OK ] Puzzle     part #2 : 46721
 
-=== AoC 2021 Day 24 ==== [time:   220 ms] : Arithmetic Logic Unit
+=== AoC 2021 Day 24 ==== [time:   328 ms] : Arithmetic Logic Unit
 [ OK ] Puzzle     part #1 : 39999698799429
 [ OK ] Puzzle     part #2 : 18116121134117
 
-=== AoC 2021 Day 25 ==== [time:    81 ms] : Sea Cucumber
+=== AoC 2021 Day 25 ==== [time:    88 ms] : Sea Cucumber
 [ OK ] Example #1 part #1 : 58
 [ OK ] Puzzle     part #1 : 579
 
@@ -1284,7 +1284,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 15220
 [ OK ] Puzzle     part #2 : RFZEKBFA
 
-=== AoC 2022 Day 11 ==== [time:    79 ms] : Monkey in the Middle
+=== AoC 2022 Day 11 ==== [time:    78 ms] : Monkey in the Middle
 [ OK ] Example #1 part #1 : 10605
 [ OK ] Example #1 part #2 : 2713310158
 [ OK ] Puzzle     part #1 : 121450
@@ -1302,7 +1302,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 5825
 [ OK ] Puzzle     part #2 : 24477
 
-=== AoC 2022 Day 14 ==== [time:   302 ms] : Regolith Reservoir
+=== AoC 2022 Day 14 ==== [time:   381 ms] : Regolith Reservoir
 [ OK ] Example #1 part #1 : 24
 [ OK ] Example #1 part #2 : 93
 [ OK ] Puzzle     part #1 : 828
@@ -1314,7 +1314,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 5142231
 [ OK ] Puzzle     part #2 : 10884459367718
 
-=== AoC 2022 Day 16 ==== [time:    19 ms] : Proboscidea Volcanium
+=== AoC 2022 Day 16 ==== [time:    23 ms] : Proboscidea Volcanium
 [ OK ] Example #1 part #1 : 1646
 [ OK ] Example #1 part #2 : 1706
 [ OK ] Puzzle     part #1 : 1871
@@ -1326,7 +1326,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 3161
 [ OK ] Puzzle     part #2 : 1575931232076
 
-=== AoC 2022 Day 18 ==== [time:     5 ms] : Boiling Boulders
+=== AoC 2022 Day 18 ==== [time:     7 ms] : Boiling Boulders
 [ OK ] Example #1 part #1 : 10
 [ OK ] Example #1 part #2 : 10
 [ OK ] Example #2 part #1 : 64
@@ -1334,37 +1334,37 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 3498
 [ OK ] Puzzle     part #2 : 2008
 
-=== AoC 2022 Day 19 ==== [time:  2253 ms] : Not Enough Minerals
+=== AoC 2022 Day 19 ==== [time:  3092 ms] : Not Enough Minerals
 [ OK ] Example #1 part #1 : 33
 [ OK ] Example #1 part #2 : 3472
 [ OK ] Puzzle     part #1 : 1550
 [ OK ] Puzzle     part #2 : 18630
 
-=== AoC 2022 Day 20 ==== [time:   807 ms] : Grove Positioning System
+=== AoC 2022 Day 20 ==== [time:   828 ms] : Grove Positioning System
 [ OK ] Example #1 part #1 : 3
 [ OK ] Example #1 part #2 : 1623178306
 [ OK ] Puzzle     part #1 : 2203
 [ OK ] Puzzle     part #2 : 6641234038999
 
-=== AoC 2022 Day 21 ==== [time:     1 ms] : Monkey Math
+=== AoC 2022 Day 21 ==== [time:     2 ms] : Monkey Math
 [ OK ] Example #1 part #1 : 152
 [ OK ] Example #1 part #2 : 301
 [ OK ] Puzzle     part #1 : 78342931359552
 [ OK ] Puzzle     part #2 : 3296135418820
 
-=== AoC 2022 Day 22 ==== [time:     0 ms] : Monkey Map
+=== AoC 2022 Day 22 ==== [time:     1 ms] : Monkey Map
 [ OK ] Example #1 part #1 : 6032
 [ OK ] Example #1 part #2 : 5031
 [ OK ] Puzzle     part #1 : 136054
 [ OK ] Puzzle     part #2 : 122153
 
-=== AoC 2022 Day 23 ==== [time:  1059 ms] : Unstable Diffusion
+=== AoC 2022 Day 23 ==== [time:  1407 ms] : Unstable Diffusion
 [ OK ] Example #1 part #1 : 110
 [ OK ] Example #1 part #2 : 20
 [ OK ] Puzzle     part #1 : 3766
 [ OK ] Puzzle     part #2 : 954
 
-=== AoC 2022 Day 24 ==== [time:    76 ms] : Blizzard Basin
+=== AoC 2022 Day 24 ==== [time:   116 ms] : Blizzard Basin
 [ OK ] Example #1 part #1 : 10
 [ OK ] Example #1 part #2 : 30
 [ OK ] Example #2 part #1 : 18
@@ -1377,7 +1377,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 20==1==12=0111=2--20
 
 ======= 2023 ===================================================
-=== AoC 2023 Day  1 ==== [time:     1 ms] : Trebuchet?!
+=== AoC 2023 Day  1 ==== [time:     2 ms] : Trebuchet?!
 [ OK ] Example #1 part #1 : 142
        Example #1 part #2 : n/a
        Example #2 part #1 : n/a
@@ -1415,7 +1415,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 3316275
 [ OK ] Puzzle     part #2 : 27102791
 
-=== AoC 2023 Day  7 ==== [time:     4 ms] : Camel Cards
+=== AoC 2023 Day  7 ==== [time:     7 ms] : Camel Cards
 [ OK ] Example #1 part #1 : 6440
 [ OK ] Example #1 part #2 : 5905
 [ OK ] Puzzle     part #1 : 251121738
@@ -1431,7 +1431,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 21883
 [ OK ] Puzzle     part #2 : 12833235391111
 
-=== AoC 2023 Day  9 ==== [time:     0 ms] : Mirage Maintenance
+=== AoC 2023 Day  9 ==== [time:     1 ms] : Mirage Maintenance
 [ OK ] Example #1 part #1 : 114
 [ OK ] Example #1 part #2 : 2
 [ OK ] Puzzle     part #1 : 1861775706
@@ -1453,13 +1453,13 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 6820
 [ OK ] Puzzle     part #2 : 337
 
-=== AoC 2023 Day 11 ==== [time:    10 ms] : Cosmic Expansion
+=== AoC 2023 Day 11 ==== [time:    12 ms] : Cosmic Expansion
 [ OK ] Example #1 part #1 : 374
 [ OK ] Example #1 part #2 : 8410
 [ OK ] Puzzle     part #1 : 9329143
 [ OK ] Puzzle     part #2 : 710674907809
 
-=== AoC 2023 Day 12 ==== [time:  1480 ms] : Hot Springs
+=== AoC 2023 Day 12 ==== [time:  1806 ms] : Hot Springs
 [ OK ] Example #1 part #1 : 21
 [ OK ] Example #1 part #2 : 525152
 [ OK ] Puzzle     part #1 : 8193
@@ -1471,7 +1471,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 29165
 [ OK ] Puzzle     part #2 : 32192
 
-=== AoC 2023 Day 14 ==== [time:   130 ms] : Parabolic Reflector Dish
+=== AoC 2023 Day 14 ==== [time:   180 ms] : Parabolic Reflector Dish
 [ OK ] Example #1 part #1 : 136
 [ OK ] Example #1 part #2 : 64
 [ OK ] Puzzle     part #1 : 112048
@@ -1483,13 +1483,13 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 517015
 [ OK ] Puzzle     part #2 : 286104
 
-=== AoC 2023 Day 16 ==== [time:   561 ms] : The Floor Will Be Lava
+=== AoC 2023 Day 16 ==== [time:   640 ms] : The Floor Will Be Lava
 [ OK ] Example #1 part #1 : 46
 [ OK ] Example #1 part #2 : 51
 [ OK ] Puzzle     part #1 : 7472
 [ OK ] Puzzle     part #2 : 7716
 
-=== AoC 2023 Day 17 ==== [time:   725 ms] : Clumsy Crucible
+=== AoC 2023 Day 17 ==== [time:   896 ms] : Clumsy Crucible
 [ OK ] Example #1 part #1 : 102
 [ OK ] Example #1 part #2 : 94
        Example #2 part #1 : n/a
@@ -1497,19 +1497,19 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 684
 [ OK ] Puzzle     part #2 : 822
 
-=== AoC 2023 Day 18 ==== [time:    93 ms] : Lavaduct Lagoon
+=== AoC 2023 Day 18 ==== [time:   121 ms] : Lavaduct Lagoon
 [ OK ] Example #1 part #1 : 62
 [ OK ] Example #1 part #2 : 952408144115
 [ OK ] Puzzle     part #1 : 40131
 [ OK ] Puzzle     part #2 : 104454050898331
 
-=== AoC 2023 Day 19 ==== [time:    73 ms] : Aplenty
+=== AoC 2023 Day 19 ==== [time:    85 ms] : Aplenty
 [ OK ] Example #1 part #1 : 19114
 [ OK ] Example #1 part #2 : 167409079868000
 [ OK ] Puzzle     part #1 : 432434
 [ OK ] Puzzle     part #2 : 132557544578569
 
-=== AoC 2023 Day 20 ==== [time:   135 ms] : Pulse Propagation
+=== AoC 2023 Day 20 ==== [time:   159 ms] : Pulse Propagation
 [ OK ] Example #1 part #1 : 32000000
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : 11687500
@@ -1517,13 +1517,13 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 919383692
 [ OK ] Puzzle     part #2 : 247702167614647
 
-=== AoC 2023 Day 21 ==== [time:  1676 ms] : Step Counter
+=== AoC 2023 Day 21 ==== [time:  2224 ms] : Step Counter
 [ OK ] Example #1 part #1 : 16
        Example #1 part #2 : n/a
 [ OK ] Puzzle     part #1 : 3820
 [ OK ] Puzzle     part #2 : 632421652138917
 
-=== AoC 2023 Day 22 ==== [time:   136 ms] : Sand Slabs
+=== AoC 2023 Day 22 ==== [time:   222 ms] : Sand Slabs
 [ OK ] Example #1 part #1 : 5
 [ OK ] Example #1 part #2 : 7
 [ OK ] Puzzle     part #1 : 434
@@ -1532,13 +1532,13 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 === AoC 2023 Day 23 ==== [time:     0 ms] : A Long Walk
 [SKIP]
 
-=== AoC 2023 Day 24 ==== [time:    58 ms] : Never Tell Me The Odds
+=== AoC 2023 Day 24 ==== [time:    63 ms] : Never Tell Me The Odds
 [ OK ] Example #1 part #1 : 2
 [ OK ] Example #1 part #2 : 47
 [ OK ] Puzzle     part #1 : 31208
 [ OK ] Puzzle     part #2 : 580043851566574
 
-=== AoC 2023 Day 25 ==== [time:     2 ms] : Snowverload
+=== AoC 2023 Day 25 ==== [time:     3 ms] : Snowverload
 [ OK ] Example #1 part #1 : 54
 [ OK ] Puzzle     part #1 : 619225
 
@@ -1577,7 +1577,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 5639
 [ OK ] Puzzle     part #2 : 5273
 
-=== AoC 2024 Day  6 ==== [time:  2429 ms] : Guard Gallivant
+=== AoC 2024 Day  6 ==== [time:  3384 ms] : Guard Gallivant
 [ OK ] Example #1 part #1 : 41
 [ OK ] Example #1 part #2 : 6
 [ OK ] Puzzle     part #1 : 4515
@@ -1594,13 +1594,13 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 320
 [ OK ] Puzzle     part #2 : 1157
 
-=== AoC 2024 Day  9 ==== [time:    29 ms] : Disk Fragmenter
+=== AoC 2024 Day  9 ==== [time:    51 ms] : Disk Fragmenter
 [ OK ] Example #1 part #1 : 1928
 [ OK ] Example #1 part #2 : 2858
 [ OK ] Puzzle     part #1 : 6332189866718
 [ OK ] Puzzle     part #2 : 6353648390778
 
-=== AoC 2024 Day 10 ==== [time:     2 ms] : Hoof It
+=== AoC 2024 Day 10 ==== [time:     3 ms] : Hoof It
 [ OK ] Example #1 part #1 : 36
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : 1
@@ -1622,7 +1622,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 674
 [ OK ] Puzzle     part #2 : 1372
 
-=== AoC 2024 Day 11 ==== [time:    37 ms] : Plutonian Pebbles
+=== AoC 2024 Day 11 ==== [time:    51 ms] : Plutonian Pebbles
 [ OK ] Example #1 part #1 : 7
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : 55312
@@ -1630,7 +1630,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 197157
 [ OK ] Puzzle     part #2 : 234430066982597
 
-=== AoC 2024 Day 12 ==== [time:     2 ms] : Garden Groups
+=== AoC 2024 Day 12 ==== [time:     3 ms] : Garden Groups
 [ OK ] Example #1 part #1 : 140
 [ OK ] Example #1 part #2 : 80
 [ OK ] Example #2 part #1 : 772
@@ -1650,7 +1650,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 26599
 [ OK ] Puzzle     part #2 : 106228669504887
 
-=== AoC 2024 Day 14 ==== [time:   339 ms] : Restroom Redoubt
+=== AoC 2024 Day 14 ==== [time:   560 ms] : Restroom Redoubt
 [ OK ] Example #1 part #1 : 12
        Example #1 part #2 : n/a
 [ OK ] Puzzle     part #1 : 229069152
@@ -1666,7 +1666,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 1383666
 [ OK ] Puzzle     part #2 : 1412866
 
-=== AoC 2024 Day 16 ==== [time:   700 ms] : Reindeer Maze
+=== AoC 2024 Day 16 ==== [time:   962 ms] : Reindeer Maze
 [ OK ] Example #1 part #1 : 7036
 [ OK ] Example #1 part #2 : 45
 [ OK ] Example #2 part #1 : 11048
@@ -1684,7 +1684,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 2,7,2,5,1,2,7,3,7
 [ OK ] Puzzle     part #2 : 247839002892474
 
-=== AoC 2024 Day 18 ==== [time:  1205 ms] : RAM Run
+=== AoC 2024 Day 18 ==== [time:  1573 ms] : RAM Run
 [ OK ] Example #1 part #1 : 22
 [ OK ] Example #1 part #2 : 6,1
 [ OK ] Puzzle     part #1 : 322
@@ -1696,19 +1696,19 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 247
 [ OK ] Puzzle     part #2 : 692596560138745
 
-=== AoC 2024 Day 20 ==== [time:   655 ms] : Race Condition
+=== AoC 2024 Day 20 ==== [time:   686 ms] : Race Condition
 [ OK ] Example #1 part #1 : 10
 [ OK ] Example #1 part #2 : 285
 [ OK ] Puzzle     part #1 : 1450
 [ OK ] Puzzle     part #2 : 1015247
 
-=== AoC 2024 Day 21 ==== [time:     0 ms] : Keypad Conundrum
+=== AoC 2024 Day 21 ==== [time:     1 ms] : Keypad Conundrum
 [ OK ] Example #1 part #1 : 126384
        Example #1 part #2 : n/a
 [ OK ] Puzzle     part #1 : 163086
 [ OK ] Puzzle     part #2 : 198466286401228
 
-=== AoC 2024 Day 22 ==== [time:   471 ms] : Monkey Market
+=== AoC 2024 Day 22 ==== [time:   787 ms] : Monkey Market
 [ OK ] Example #1 part #1 : 37327623
        Example #1 part #2 : n/a
        Example #2 part #1 : n/a
@@ -1716,7 +1716,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 18261820068
 [ OK ] Puzzle     part #2 : 2044
 
-=== AoC 2024 Day 23 ==== [time:   200 ms] : LAN Party
+=== AoC 2024 Day 23 ==== [time:   304 ms] : LAN Party
 [ OK ] Example #1 part #1 : 7
 [ OK ] Example #1 part #2 : co,de,ka,ta
 [ OK ] Puzzle     part #1 : 1200
@@ -1741,7 +1741,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 1092
 [ OK ] Puzzle     part #2 : 6616
 
-=== AoC 2025 Day  2 ==== [time:     1 ms] : Gift Shop
+=== AoC 2025 Day  2 ==== [time:     2 ms] : Gift Shop
 [ OK ] Example #1 part #1 : 1227775554
 [ OK ] Example #1 part #2 : 4174379265
 [ OK ] Puzzle     part #1 : 40055209690
@@ -1753,7 +1753,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 17179
 [ OK ] Puzzle     part #2 : 170025781683941
 
-=== AoC 2025 Day  4 ==== [time:     6 ms] : Printing Department
+=== AoC 2025 Day  4 ==== [time:     8 ms] : Printing Department
 [ OK ] Example #1 part #1 : 13
 [ OK ] Example #1 part #2 : 43
 [ OK ] Puzzle     part #1 : 1416
@@ -1777,23 +1777,23 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 1573
 [ OK ] Puzzle     part #2 : 15093663987272
 
-=== AoC 2025 Day  8 ==== [time:    60 ms] : Playground
+=== AoC 2025 Day  8 ==== [time:    64 ms] : Playground
 [ OK ] Example #1 part #1 : 40
 [ OK ] Example #1 part #2 : 25272
 [ OK ] Puzzle     part #1 : 42315
 [ OK ] Puzzle     part #2 : 8079278220
 
-=== AoC 2025 Day  9 ==== [time:  1623 ms] : Movie Theater
+=== AoC 2025 Day  9 ==== [time:  1610 ms] : Movie Theater
 [ OK ] Example #1 part #1 : 50
 [ OK ] Example #1 part #2 : 24
 [ OK ] Puzzle     part #1 : 4774877510
 [ OK ] Puzzle     part #2 : 1560475800
 
-=== AoC 2025 Day 10 ==== [time:   176 ms] : Factory
+=== AoC 2025 Day 10 [AI] [time:    25 ms] : Factory
 [ OK ] Example #1 part #1 : 7
 [ OK ] Example #1 part #2 : 33
 [ OK ] Puzzle     part #1 : 509
-       Puzzle     part #2 : 4932 [missing expected solution]
+[ OK ] Puzzle     part #2 : 20083
 
 === AoC 2025 Day 11 ==== [time:     1 ms] : Reactor
 [ OK ] Example #1 part #1 : 5
@@ -1834,7 +1834,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 3963
 [ OK ] Puzzle     part #2 : 6427
 
-=== AoC 2026 Day  3 [AI] [time:     7 ms] : Foggy Forest
+=== AoC 2026 Day  3 [AI] [time:     9 ms] : Foggy Forest
 [ OK ] Example #1 part #1 : 1
        Example #1 part #2 : n/a
 [ OK ] Example #2 part #1 : 2
@@ -1854,7 +1854,7 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 413
 [ OK ] Puzzle     part #2 : 2467
 
-=== AoC 2026 Day  4 [AI] [time:     2 ms] : Perilous Pier
+=== AoC 2026 Day  4 [AI] [time:     3 ms] : Perilous Pier
 [ OK ] Example #1 part #1 : 16
 [ OK ] Example #1 part #2 : 29
 [ OK ] Example #2 part #1 : 31
@@ -1862,15 +1862,59 @@ Advent of Code - solutions in Rust, (c) 2027 by TBali
 [ OK ] Puzzle     part #1 : 8148
 [ OK ] Puzzle     part #2 : 1705
 
-=== AoC 2026 Day  5 [AI] [time:     6 ms] : Rhythmic Factory
+=== AoC 2026 Day  5 [AI] [time:     7 ms] : Rhythmic Factory
 [ OK ] Example #1 part #1 : 4268
 [ OK ] Example #1 part #2 : 35332647
 [ OK ] Puzzle     part #1 : 17893
 [ OK ] Puzzle     part #2 : 45651060
 
-====== Total: === Time:  6079 ms,  12 seasons, 267 puzzles (3 skipped), 407 examples
-====== Stats: === Solved manually: 35 fully,      1 part-1 only,  7 using hints, 86 translated (a manual PHP solution)
-                         with AI:   3 automated,  0 AI-assisted, 135 AI-translated. Unsolved: 7, Total: 274
+=== AoC 2026 Day  6 [AI] [time:     3 ms] : Obscured Airfield
+[ OK ] Example #1 part #1 : 6
+[ OK ] Example #1 part #2 : 12,22
+[ OK ] Puzzle     part #1 : 215
+[ OK ] Puzzle     part #2 : 37,52
+
+=== AoC 2026 Day  7 [AI] [time:    12 ms] : Lava Flows
+[ OK ] Example #1 part #1 : 10185,13797
+       Example #1 part #2 : n/a
+[ OK ] Puzzle     part #1 : 11063,10112
+[ OK ] Puzzle     part #2 : 19168,18757
+
+=== AoC 2026 Day  8 [AI] [time:     0 ms] : Word Pass
+[ OK ] Example #1 part #1 : dceacbed
+[ OK ] Example #1 part #2 : edebcaac
+[ OK ] Puzzle     part #1 : fhdfgshdrwgshqhd
+[ OK ] Puzzle     part #2 : frwhsgfdqfrwgsdh
+
+=== AoC 2026 Day  9 [AI] [time:    37 ms] : Peaceful Parlor
+[ OK ] Example #1 part #1 : 290521
+[ OK ] Example #1 part #2 : 662985
+[ OK ] Example #2 part #1 : 50104
+[ OK ] Example #2 part #2 : 50104
+[ OK ] Example #3 part #1 : 1853455
+[ OK ] Example #3 part #2 : 2663193
+[ OK ] Puzzle     part #1 : 8117765593
+[ OK ] Puzzle     part #2 : 8827908951
+
+=== AoC 2026 Day 10 [AI] [time:   367 ms] : Icy Expanse
+[ OK ] Example #1 part #1 : 48384
+[ OK ] Example #1 part #2 : 11424
+[ OK ] Puzzle     part #1 : 37021630464
+[ OK ] Puzzle     part #2 : 677055600
+
+=== AoC 2026 Day 11 [AI] [time:    16 ms] : Sprawling Warehouse
+[ OK ] Example #1 part #1 : 3545
+[ OK ] Example #1 part #2 : 40
+[ OK ] Puzzle     part #1 : 15492093
+[ OK ] Puzzle     part #2 : 199818374450364
+
+=== AoC 2026 Day 12 [AI] [time:    43 ms] : Unfathomable Workshop
+[ OK ] Example #1 part #1 : 19472200
+[ OK ] Puzzle     part #1 : 1006568162718594
+
+====== Total: === Time:  6745 ms,  12 seasons, 274 puzzles (3 skipped), 416 examples
+====== Stats: === Solved manually: 35 fully,      0 part-1 only,  7 using hints, 86 translated (a manual PHP solution)
+                         with AI:  11 automated,  0 AI-assisted, 135 AI-translated. Unsolved: 0, Total: 274
 
 [ OK ] All tests passed.
 ```

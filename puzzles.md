@@ -14,16 +14,16 @@
 |[2022](#2022)|![-](https://img.shields.io/badge/stars%20⭐-50-green)       |
 |[2023](#2023)|![-](https://img.shields.io/badge/stars%20⭐-50-green)       |
 |[2024](#2024)|![-](https://img.shields.io/badge/stars%20⭐-50-green)       |
-|[2025](#2025)|![-](https://img.shields.io/badge/stars%20⭐-22-yellow)      |
-|[2026](#2026)|![-](https://img.shields.io/badge/stars%20⭐-10-yellow)      |
-|__Total__    |![total](https://img.shields.io/badge/stars%20⭐-532-green)  |
+|[2025](#2025)|![-](https://img.shields.io/badge/stars%20⭐-24-green)       |
+|[2026](#2026)|![-](https://img.shields.io/badge/stars%20⭐-24-green)       |
+|__Total__    |![total](https://img.shields.io/badge/stars%20⭐-548-green)  |
 
 ## Legend
 
 - `-`   : not solved yet
 - `1`   : solved manually, part 1 only
 - `+`   : solved manually, both parts
-- `+ h` : solved manually, using human hint
+- `+ h` : solved manually, using a human hint from subreddit
 - `+ t` : solved manually, by translating the (manual) PHP solution
 - `ai t`: ai translated the (manual) PHP solution
 - `ai a`: solved with some AI assistance
@@ -364,7 +364,7 @@ Hint from `subreddit` was used for Day 14 part 2 (what shape to look for).
 |  +  |2025|  7|Laboratories                              |simulation                                               |
 |  +  |2025|  8|Playground                                |graph                                                    |
 |  +  |2025|  9|Movie Theater                             |point in polygon                                         |
-|  1  |2025| 10|Factory                                   |BFS, backtracking                                        |
+|ai s |2025| 10|Factory                                   |BFS, backtracking                                        |
 |  +  |2025| 11|Reactor                                   |recursion, memoization                                   |
 |  +  |2025| 12|Christmas Tree Farm                       |                                                         |
 
@@ -377,10 +377,10 @@ Hint from `subreddit` was used for Day 14 part 2 (what shape to look for).
 |ai s |2026|  3|Foggy Forest                              |                                                         |
 |ai s |2026|  4|Perilous Pier                             |                                                         |
 |ai s |2026|  5|Rhythmic Factory                          |                                                         |
-|  -  |2026|  6|Obscured Airfield                         |                                                         |
-|  -  |2026|  7|Lava Flows                                |                                                         |
-|  -  |2026|  8|Word Pass                                 |                                                         |
-|  -  |2026|  9|Peaceful Parlor                           |                                                         |
-|  -  |2026| 10|Icy Expanse                               |                                                         |
-|  -  |2026| 11|Sprawling Warehouse                       |                                                         |
-|  -  |2026| 12|Unfathomable Workshop                     |                                                         |
+|ai s |2026|  6|Obscured Airfield                         |                                                         |
+|ai s |2026|  7|Lava Flows                                |                                                         |
+|ai s |2026|  8|Word Pass                                 |                                                         |
+|ai s |2026|  9|Peaceful Parlor                           |                                                         |
+|ai s |2026| 10|Icy Expanse                               |                                                         |
+|ai s |2026| 11|Sprawling Warehouse                       |                                                         |
+|ai s |2026| 12|Unfathomable Workshop                     |                                                         |

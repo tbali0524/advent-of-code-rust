@@ -135,3 +135,16 @@
 [2026-12-26 22:13] translated [Year 2021 Day 23](src/aoc2021/aoc2021day23.rs) part 1+2 from a [PHP solution](https://raw.githubusercontent.com/tbali0524/advent-of-code-solutions/refs/heads/main/src/Aoc2021/Aoc2021Day23.php)
 [2026-12-26 22:13] translated [Year 2021 Day 24](src/aoc2021/aoc2021day24.rs) part 1+2 from a [PHP solution](https://raw.githubusercontent.com/tbali0524/advent-of-code-solutions/refs/heads/main/src/Aoc2021/Aoc2021Day24.php)
 [2026-12-26 22:13] translated [Year 2021 Day 25](src/aoc2021/aoc2021day25.rs) part 1 from a [PHP solution](https://raw.githubusercontent.com/tbali0524/advent-of-code-solutions/refs/heads/main/src/Aoc2021/Aoc2021Day25.php)
+[2026-12-26 22:48] solved [Year 2026 Day 06](src/aoc2026/aoc2026day06.rs) part 1
+[2026-12-26 22:48] solved [Year 2026 Day 06](src/aoc2026/aoc2026day06.rs) part 2
+[2026-12-26 23:16] solved [Year 2026 Day 07](src/aoc2026/aoc2026day07.rs) part 1
+[2026-12-26 23:16] solved [Year 2026 Day 07](src/aoc2026/aoc2026day07.rs) part 2
+[2026-12-26 23:38] solved [Year 2026 Day 08](src/aoc2026/aoc2026day08.rs) part 1
+[2026-12-26 23:38] solved [Year 2026 Day 08](src/aoc2026/aoc2026day08.rs) part 2
+[2026-12-26 23:49] solved [Year 2026 Day 09](src/aoc2026/aoc2026day09.rs) part 1
+[2026-12-26 23:49] solved [Year 2026 Day 09](src/aoc2026/aoc2026day09.rs) part 2
+[2026-12-27 00:00] solved [Year 2026 Day 10](src/aoc2026/aoc2026day10.rs) part 1
+[2026-12-27 00:00] solved [Year 2026 Day 10](src/aoc2026/aoc2026day10.rs) part 2
+[2026-12-27 00:12] solved [Year 2026 Day 11](src/aoc2026/aoc2026day11.rs) part 1
+[2026-12-27 00:12] solved [Year 2026 Day 11](src/aoc2026/aoc2026day11.rs) part 2
+[2026-12-27 00:26] solved [Year 2026 Day 12](src/aoc2026/aoc2026day12.rs) part 1
